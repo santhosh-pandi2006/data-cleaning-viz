@@ -1,0 +1,46 @@
+{
+  "input_file": "C:\\Users\\SANTHOSH PANDI M\\.gemini\\antigravity\\scratch\\data-cleaning-viz\\data\\raw\\raw_retail_sales.csv",
+  "output_file": "C:\\Users\\SANTHOSH PANDI M\\.gemini\\antigravity\\scratch\\data-cleaning-viz\\data\\processed\\cleaned_retail_sales.csv",
+  "initial_rows": 1500,
+  "final_rows": 1323,
+  "rows_removed": {
+    "exact_duplicates": 90,
+    "duplicate_transaction_ids": 0,
+    "unparseable_order_dates": 53,
+    "non_positive_quantity": 34,
+    "total_rows_removed": 177
+  },
+  "nulls_imputed": {
+    "customer_id": 113,
+    "unit_price": 102,
+    "discount_pct": 104,
+    "total_nulls_imputed": 319
+  },
+  "outliers_capped": {
+    "quantity": {
+      "count": 85,
+      "q1": 1.0,
+      "q3": 3.0,
+      "iqr": 2.0,
+      "upper_bound": 6.0,
+      "max_before_cap": 1200.0,
+      "max_after_cap": 6.0
+    },
+    "unit_price": {
+      "count": 138,
+      "q1": 51.84,
+      "q3": 196.245,
+      "iqr": 144.405,
+      "upper_bound": 412.85,
+      "max_before_cap": 99802.05,
+      "max_after_cap": 412.85
+    },
+    "total_outliers_capped": 223
+  },
+  "engineered_columns": [
+    "gross_sales",
+    "net_revenue",
+    "order_month",
+    "day_of_week"
+  ]
+}

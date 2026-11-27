@@ -1,0 +1,1501 @@
+transaction_id,order_date,customer_id,category,sub_category,region,payment_method,quantity,unit_price,discount_pct
+TXN-101117,N/A,CUST-0049,Electronics  ,Tablet,North,Debit Card,3,387.21,10.0
+TXN-101369,2025-09-29,,Electronics,Smartwatch,East,Debit Card,1,186.63,15.0
+TXN-100423,2024-07-20,CUST-0100,Electronics,Smartwatch,East,Debit Card,1,442.97,
+TXN-100414,2025-08-28,CUST-0409,sports & outdoors ,Camping Tent,East  ,UPI,6,97.2,10.0
+TXN-100452,2024-09-01,,Sports & Outdoors,Running Shoes,North,UPI,-2,109.07,5.0
+TXN-100862,16/05/2025,CUST-0268,beauty & personal care,Hair Dryer, SOUTH ,Debit Card,-5,77.36,0.0
+TXN-101064,2025-01-03,CUST-0132,Home & Kitchen,Air Purifier,South,UPI,1,264.73,10.0
+TXN-100742,2025-03-31,CUST-0280,Electronics,Headphones,East,Debit Card,1,107.82,0.0
+TXN-101273,2025-03-14,,Clothing,T-Shirt,West,Cash on Delivery,1,22.27,10.0
+TXN-100260,26/06/2025,CUST-0143,HOME & KITCHEN,Blender,North,Debit Card,1,122.52,15.0
+TXN-100889,2024-01-27,CUST-0032, ELECTRONICS ,Laptop,central ,Credit Card,2,1482.5,0.0
+TXN-101367,2025-10-27,CUST-0242,Electronics,Headphones,North,Debit Card,4,126.51,10.0
+TXN-100713,2024-02-22,CUST-0236,Sports & Outdoors,Yoga Mat,East,UPI,2,66.93,0.0
+TXN-101383,26/04/2025,CUST-0038,Home & Kitchen,Desk Lamp, SOUTH ,Debit Card,4,71.9,
+TXN-100071,2025-05-31,CUST-0235,Electronics,Bluetooth Speaker,West,UPI,3,51.04,0.0
+TXN-101269,2025-09-20,CUST-0104,Home & Kitchen,Cookware Set,North  ,Credit Card,8,240.74,0.0
+TXN-100089,2024-03-08,CUST-0102,Electronics,Smartwatch,NORTH,Credit Card,6,145.25,20.0
+TXN-100608,2024-12-17,CUST-0422, ELECTRONICS ,Tablet,West,UPI,2,,0.0
+TXN-100434,05/10/2024,CUST-0086,SPORTS & OUTDOORS,Yoga Mat,West,Credit Card,3,67.0,20.0
+TXN-100052,21/02/2024,CUST-0389,Electronics,Headphones,West,UPI,1,130.53,0.0
+TXN-101200,26/10/2025,CUST-0449,Beauty & Personal Care,Moisturizer,CENTRAL,UPI,6,19.82,
+TXN-101129,2025-01-02,CUST-0303,Beauty & Personal Care,Moisturizer,EAST,Debit Card,4,60.41,20.0
+TXN-101191,2024-08-03,CUST-0316,Clothing  ,Sneakers,north ,Cash on Delivery,1,119.93,10.0
+TXN-101250,2025-13-45,CUST-0188,Books & Stationery,Notebook Set,west ,Cash on Delivery,2,,0.0
+TXN-100948,30/09/2024,CUST-0153,Sports & Outdoors,Camping Tent,south ,Debit Card,1,238.9,10.0
+TXN-100433,2025-05-15,CUST-0209,beauty & personal care ,Moisturizer,central,Credit Card,4,17.16,20.0
+TXN-100709,2025-05-08,CUST-0368,Clothing,T-Shirt,West,Credit Card,1,29.15,5.0
+TXN-100744,2025-11-05,CUST-0140,electronics ,Bluetooth Speaker,Central  ,Cash on Delivery,1,58.69,10.0
+TXN-101235,2024-03-27,CUST-0359,ELECTRONICS,Headphones,West,UPI,1,41.15,10.0
+TXN-101282,12/11/2024,CUST-0112,Clothing  ,Dress,North,Net Banking,4,43.93,25.0
+TXN-101086,2024-01-04,,Beauty & Personal Care,Hair Dryer,West,Debit Card,2,49.88,0.0
+TXN-100611,24/03/2024,CUST-0277,home & kitchen,Blender,South,Debit Card,3,59.76,0.0
+TXN-101285,16/01/2025,CUST-0446,Books & Stationery,Notebook Set,West,Debit Card,2,29.2,30.0
+TXN-101042,23/05/2024,CUST-0117,Beauty & Personal Care,Perfume,East,Net Banking,1,58.59,10.0
+TXN-100221,16/10/2025,CUST-0138,CLOTHING,Sneakers,south,Credit Card,250,76.15,0.0
+TXN-100340,22/07/2025,CUST-0339,Books & Stationery,Art Supplies,WEST,UPI,3,86.53,25.0
+TXN-100424,2024-08-18,CUST-0115,Electronics,Tablet,EAST,Debit Card,2,,15.0
+TXN-100429,2025-02-14,CUST-0358,Electronics,Headphones,south,Debit Card,1,214.6,5.0
+TXN-101106,2025-10-31,CUST-0259,Beauty & Personal Care,Perfume,South,UPI,2,146.09,0.0
+TXN-100077,2025-02-09,CUST-0400,CLOTHING,T-Shirt,West,Cash on Delivery,5,17.78,0.0
+TXN-101392,2024-09-06,CUST-0082,Sports & Outdoors,Water Bottle, SOUTH ,Credit Card,2,36.54,5.0
+TXN-100440,2024-01-15,CUST-0041,Home & Kitchen,Desk Lamp,South,Net Banking,-2,56.85,0.0
+TXN-101337,31/03/2025,CUST-0274,Electronics,Laptop,SOUTH,UPI,250,763.31,5.0
+TXN-100865,2024-10-25,CUST-0060,Electronics,Laptop, SOUTH ,UPI,1,760.43,5.0
+TXN-101081,2024-02-02,CUST-0062,Clothing,Jacket,South,Cash on Delivery,3,72.89,20.0
+TXN-100355,2024-12-13,CUST-0190,Home & Kitchen,Cookware Set,North,UPI,3,182.97,25.0
+TXN-100366,26/06/2025,CUST-0302,Clothing,Jacket,East,Credit Card,3,88671.71,25.0
+TXN-100310,07/09/2025,CUST-0025,Electronics,Tablet,central ,Credit Card,3,,10.0
+TXN-100737,2025-13-45,CUST-0321, ELECTRONICS ,Bluetooth Speaker,South,UPI,4,188.96,10.0
+TXN-100999,2025-07-19,CUST-0330,Books & Stationery,Art Supplies,South,UPI,6,84.29,20.0
+TXN-100622,05/02/2024,CUST-0198,home & kitchen,Coffee Maker,East,Cash on Delivery,1,184.22,5.0
+TXN-100544,2024-11-28,CUST-0293,Books & Stationery,Hardcover Novel,central,Credit Card,2,20.08,10.0
+TXN-101141,2025-02-18,CUST-0091,CLOTHING,Sneakers,North,Credit Card,2,89.87,30.0
+TXN-101297,2024-08-23,CUST-0114,electronics ,Smartwatch,East,Credit Card,10,211.84,5.0
+TXN-100555,20/09/2025,,Electronics,Tablet,South  ,Cash on Delivery,3,426.66,20.0
+TXN-100680,2025-02-24,CUST-0428,clothing ,Sneakers,North,UPI,4,147.24,10.0
+TXN-100050,10/09/2025,CUST-0384,electronics,Laptop,East,UPI,2,1310.77,5.0
+TXN-100491,2024-03-22,CUST-0296,Beauty & Personal Care,Moisturizer,North,Digital Wallet,8,19.75,10.0
+TXN-100317,2025-08-25,CUST-0328,clothing,Dress,East,Debit Card,3,89.6,15.0
+TXN-100905,2024-09-06,CUST-0294,books & stationery,Art Supplies,South,Net Banking,1,65.98,5.0
+TXN-100637,2024-04-02,CUST-0032,Beauty & Personal Care,Moisturizer,north,Debit Card,2,55.8,15.0
+TXN-100561,03/07/2025,CUST-0023,Electronics,Bluetooth Speaker,East,UPI,1,176.65,0.0
+TXN-100487,25/02/2024,CUST-0101,Home & Kitchen,Air Purifier,North,Net Banking,-2,294.4,20.0
+TXN-100068,20/08/2025,CUST-0281,Clothing,Sneakers,East,UPI,2,71.81,
+TXN-100812,2024-02-08,CUST-0240,electronics ,Laptop,South,Debit Card,1,912.51,10.0
+TXN-100494,27/01/2025,CUST-0433,clothing,Sneakers,South,Debit Card,1,76620.04,15.0
+TXN-100311,08/01/2025,CUST-0028,Home & Kitchen,Cookware Set,East,Credit Card,3,141.7,
+TXN-101097,2025-07-04,CUST-0450,Electronics,Bluetooth Speaker,West,Credit Card,2,124.15,15.0
+TXN-101248,2024-04-01,CUST-0196,Electronics,Headphones,West  ,Credit Card,2,32.56,0.0
+TXN-100185,2024-01-31,CUST-0159,Beauty & Personal Care,Perfume,West,UPI,10,113.27,15.0
+TXN-100307,07/06/2024,CUST-0135,CLOTHING,Sneakers,North,Debit Card,8,85.93,15.0
+TXN-100853,2024-10-24,CUST-0151,Sports & Outdoors,Yoga Mat,West,Credit Card,1,43.11,15.0
+TXN-100793,2024-07-21,CUST-0390,clothing,Dress,central ,Digital Wallet,-4,182.6,20.0
+TXN-100290,2025-03-07,CUST-0260,Electronics,Headphones,central ,UPI,2,62.66,0.0
+TXN-100707,28/06/2025,CUST-0065,Sports & Outdoors,Running Shoes,North,Net Banking,3,124.17,0.0
+TXN-101330,2025-05-20,CUST-0222,Electronics,Laptop,East,Debit Card,3,1635.29,10.0
+TXN-100655,2025-01-13,CUST-0423,Sports & Outdoors,Running Shoes,East  ,Debit Card,4,110.68,0.0
+TXN-100523,26/09/2025,CUST-0088,electronics ,Smartwatch,North,Net Banking,1,301.21,25.0
+TXN-100462,2024-11-03,,Electronics,Bluetooth Speaker,CENTRAL,Debit Card,3,183.32,
+TXN-100931,06/10/2024,CUST-0397,Clothing,Jeans,Central,Net Banking,1,62.95,0.0
+TXN-101035,2025-03-01,CUST-0313,Clothing,Sneakers,Central,Cash on Delivery,3,58.6,15.0
+TXN-100030,08/06/2025,CUST-0137,Beauty & Personal Care  ,Serum,NORTH,UPI,-1,44.79,0.0
+TXN-100241,2025-02-11,CUST-0303,Sports & Outdoors,Camping Tent,East,Digital Wallet,2,345.56,0.0
+TXN-100799,2024-05-10,CUST-0030,Beauty & Personal Care,Serum,East,UPI,1,69.29,
+TXN-100818,2024-05-08,CUST-0017,Home & Kitchen,Cookware Set,West,Debit Card,1,197.35,
+TXN-100066,2024-07-25,CUST-0417,Home & Kitchen,Air Purifier,South,Credit Card,5,127.8,0.0
+TXN-100602,2025-07-17,,beauty & personal care,Serum,Central,Debit Card,1,47.62,0.0
+TXN-100925,2024-11-06,CUST-0061, ELECTRONICS ,Laptop,West,Credit Card,6,926.94,0.0
+TXN-100755,2025-10-15,,beauty & personal care,Moisturizer,South,Credit Card,4,34.72,10.0
+TXN-100927,03/08/2025,CUST-0029,electronics ,Bluetooth Speaker,Central,Credit Card,2,219.66,15.0
+TXN-101102,2024-08-13,,Clothing,Jacket,East,Credit Card,1,108.9,
+TXN-100248,2024-02-07,CUST-0112,Clothing  ,Jacket,South,UPI,1,219.31,10.0
+TXN-100278,17/04/2024,CUST-0306,Home & Kitchen,Air Purifier,south ,Cash on Delivery,1,201.34,
+TXN-101403,2025-09-23,CUST-0321,Books & Stationery,Hardcover Novel,West,Net Banking,4,36.05,0.0
+TXN-101067,2025-08-28,CUST-0054,Clothing,Sneakers,north ,Net Banking,2,84.55,5.0
+TXN-100480,unknown,CUST-0027,Clothing,Jeans, SOUTH ,Credit Card,8,37.14,10.0
+TXN-100427,08/05/2025,,Electronics,Bluetooth Speaker,East,UPI,2,217.65,5.0
+TXN-100124,17/02/2024,CUST-0176,Clothing,Jacket,North,Credit Card,6,,30.0
+TXN-101170,08/11/2024,CUST-0234,Electronics,Headphones,South,UPI,2,160.18,10.0
+TXN-100395,2025-02-19,CUST-0305,Electronics,Headphones,West,UPI,1,239.42,0.0
+TXN-100986,2024-07-14,,Books & Stationery,Hardcover Novel,North,Digital Wallet,3,13526.59,0.0
+TXN-100716,29/10/2025,,Electronics,Smartwatch,South,Cash on Delivery,4,205.17,0.0
+TXN-101135,22/11/2024,,Books & Stationery,Art Supplies,CENTRAL,UPI,1,68.63,20.0
+TXN-101085,2025-04-18,CUST-0332,books & stationery ,Art Supplies,West,Credit Card,3,16.37,0.0
+TXN-100498,2025-08-28,CUST-0369, HOME & KITCHEN ,Air Purifier, EAST ,Debit Card,1,98.98,
+TXN-100045,2024-04-21,CUST-0439,Sports & Outdoors,Water Bottle,East,Net Banking,2,44.82,5.0
+TXN-100060,22/07/2024,,Electronics,Bluetooth Speaker,East,Credit Card,1,155.88,15.0
+TXN-101162,2025-01-13,CUST-0043,Beauty & Personal Care,Moisturizer,North  ,Net Banking,3,35.59,0.0
+TXN-100024,28/08/2025,CUST-0103,Sports & Outdoors,Yoga Mat,west,UPI,3,46.27,10.0
+TXN-100875,17/11/2025,CUST-0059, BEAUTY & PERSONAL CARE ,Serum,Central,Credit Card,2,18296.16,0.0
+TXN-100482,2025-10-24,CUST-0356, ELECTRONICS ,Smartwatch, SOUTH ,Digital Wallet,2,446.6,15.0
+TXN-101325,2024-12-11,CUST-0412,Clothing,Dress,south ,Credit Card,1,56.53,5.0
+TXN-100746,2025-12-22,CUST-0181,Home & Kitchen,Desk Lamp,west,UPI,1,81.84,0.0
+TXN-100232,2025-11-25,,Clothing,Jacket,NORTH,Debit Card,1,254.47,10.0
+TXN-100125,22/05/2024,CUST-0052,Electronics,Bluetooth Speaker,East,UPI,5,63.34,15.0
+TXN-100428,28/10/2025,CUST-0359,Sports & Outdoors,Running Shoes, NORTH ,Digital Wallet,3,57.52,25.0
+TXN-100819,17/12/2025,CUST-0273,Home & Kitchen,Air Purifier,East,UPI,3,276.62,15.0
+TXN-100169,24/07/2024,CUST-0114,CLOTHING,Jacket,Central,UPI,1,102.19,0.0
+TXN-100116,07/06/2024,CUST-0181,Sports & Outdoors,Running Shoes,West,Credit Card,6,96.55,15.0
+TXN-101089,2025-11-25,CUST-0398,Home & Kitchen,Air Purifier,EAST,UPI,3,184.61,0.0
+TXN-100987,2025-12-07,CUST-0434,Clothing,Sneakers,South,UPI,1,,0.0
+TXN-101396,2024-12-20,CUST-0151,Electronics,Laptop,South,Debit Card,8,1320.58,5.0
+TXN-100403,11/08/2025,CUST-0385,sports & outdoors,Yoga Mat,East,Debit Card,2,37.79,
+TXN-100416,21/06/2024,CUST-0259,Clothing,Jacket,west ,Credit Card,2,,5.0
+TXN-100142,2024-12-10,CUST-0449, HOME & KITCHEN ,Blender,West,UPI,3,151.11,15.0
+TXN-101234,10/04/2024,CUST-0239,Beauty & Personal Care,Hair Dryer,Central  ,Cash on Delivery,2,35.71,20.0
+TXN-101294,11/06/2024,CUST-0319,Clothing,Sneakers,EAST,Credit Card,3,49.44,0.0
+TXN-100763,2024-11-10,CUST-0044,Electronics,Bluetooth Speaker,South,Debit Card,3,84.19,10.0
+TXN-101207,2025-03-20,CUST-0253,Home & Kitchen,Coffee Maker,North,Credit Card,5,91.22,0.0
+TXN-100463,2025-04-22,CUST-0217,Books & Stationery,Technical Guide,South,Digital Wallet,5,62.57,0.0
+TXN-101244,2025-06-18,CUST-0015,electronics ,Bluetooth Speaker,West,UPI,10,185.76,5.0
+TXN-100079,21/01/2024,CUST-0132,Home & Kitchen,Air Purifier,SOUTH,UPI,1,111.12,5.0
+TXN-101005,31/03/2024,CUST-0314,Home & Kitchen,Desk Lamp,North  ,UPI,1,83.79,10.0
+TXN-100760,12/12/2025,CUST-0169,Home & Kitchen,Coffee Maker,West,Credit Card,10,95.26,5.0
+TXN-100572,07/08/2024,CUST-0256,Sports & Outdoors,Yoga Mat,East,Credit Card,1,42.92,25.0
+TXN-100016,26/09/2025,,Electronics,Bluetooth Speaker,North,Cash on Delivery,2,59.93,10.0
+TXN-100495,2025-10-19,CUST-0181,Sports & Outdoors,Yoga Mat,East,Debit Card,5,57.36,0.0
+TXN-100351,2025-10-23,CUST-0336,Home & Kitchen,Coffee Maker,SOUTH,Net Banking,2,132.38,5.0
+TXN-101000,2024-10-26,CUST-0359,Clothing,T-Shirt,west ,Credit Card,1,30.74,0.0
+TXN-100275,2025-07-24,CUST-0215,Beauty & Personal Care,Serum,North  ,UPI,1,58.71,0.0
+TXN-101192,2024-10-20,CUST-0428,Clothing,Jeans,South,Credit Card,4,43.0,0.0
+TXN-100272,2024-03-27,CUST-0096,ELECTRONICS,Laptop,South,UPI,1,1087.95,0.0
+TXN-101281,2024-09-12,CUST-0015,Clothing  ,T-Shirt,EAST,Debit Card,4,21.07,10.0
+TXN-100238,14/01/2025,CUST-0080,Sports & Outdoors,Yoga Mat,north,UPI,4,69.44,15.0
+TXN-100586,2025-07-19,CUST-0126,home & kitchen ,Desk Lamp,East,Net Banking,3,33.38,10.0
+TXN-101313,N/A,CUST-0348,Home & Kitchen,Cookware Set,North  ,Credit Card,4,336.97,30.0
+TXN-100695,2025-11-01,CUST-0074,Books & Stationery,Art Supplies,west ,Net Banking,3,19316.94,15.0
+TXN-101002,2024-08-19,CUST-0427,Clothing,Sneakers,West,Credit Card,2,,
+TXN-100323,30/03/2024,CUST-0268,Clothing,T-Shirt,East,UPI,1,22.44,0.0
+TXN-100783,2025-04-18,CUST-0182,Clothing,Sneakers,West  ,Debit Card,3,,0.0
+TXN-101359,28/11/2024,CUST-0013,Beauty & Personal Care,Hair Dryer,West  ,Debit Card,6,69.29,5.0
+TXN-101204,2024-08-06,,Beauty & Personal Care,Hair Dryer,CENTRAL,Net Banking,2,125.97,10.0
+TXN-100971,16/02/2024,CUST-0129,Clothing  ,Dress,Central,Net Banking,2,101.57,0.0
+TXN-101068,2025-01-05,CUST-0178,Beauty & Personal Care,Serum,Central,Digital Wallet,6,86.48,10.0
+TXN-100527,29/06/2025,CUST-0417,Books & Stationery,Hardcover Novel,East,Debit Card,4,16.85,0.0
+TXN-100451,2024-06-21,CUST-0387,electronics ,Smartwatch,East,Digital Wallet,500,211.43,20.0
+TXN-101171,unknown,CUST-0142,Clothing,T-Shirt,West,Debit Card,1,15.17,0.0
+TXN-100176,2025-07-29,CUST-0277,Electronics,Bluetooth Speaker,East,Credit Card,4,54.38,5.0
+TXN-100359,2025-07-06,CUST-0243,Home & Kitchen,Air Purifier,West,Credit Card,6,79.38,0.0
+TXN-100044,2024-04-19,CUST-0217,CLOTHING,Jacket,North,Credit Card,1,161.64,0.0
+TXN-100417,2024-08-14,CUST-0298,Electronics,Bluetooth Speaker,West,Debit Card,10,178.74,0.0
+TXN-100345,2025-01-07,CUST-0267,Sports & Outdoors,Yoga Mat,West,Debit Card,5,54.13,25.0
+TXN-101027,2024-09-23,CUST-0240, BOOKS & STATIONERY ,Art Supplies,Central,Cash on Delivery,1,27.36,0.0
+TXN-101402,07/07/2025,CUST-0393,Electronics,Tablet,CENTRAL,Digital Wallet,2,890.95,30.0
+TXN-100102,2024-01-06,CUST-0175,Beauty & Personal Care,Serum,East,UPI,1,38988.78,10.0
+TXN-100108,2024-04-04,CUST-0336,Clothing,Jacket,South,UPI,1,173.63,10.0
+TXN-100878,01/10/2025,,Clothing,T-Shirt,EAST,Debit Card,1,37.9,20.0
+TXN-101053,2024-12-12,CUST-0082,Clothing,Dress,West  ,Debit Card,1,131.56,0.0
+TXN-100965,2024-07-10,CUST-0359,Books & Stationery,Notebook Set, WEST ,UPI,2,18.36,5.0
+TXN-100381,29/07/2024,,Home & Kitchen,Desk Lamp,west ,Credit Card,2,47.12,0.0
+TXN-100245,23/05/2025,CUST-0107,Home & Kitchen,Desk Lamp,South,Debit Card,1,52.45,15.0
+TXN-101100,invalid_date,CUST-0014,Electronics,Headphones,West,Digital Wallet,4,85.73,15.0
+TXN-100501,2024-11-23,CUST-0160,Beauty & Personal Care,Hair Dryer, SOUTH ,Debit Card,3,60.8,10.0
+TXN-100701,2025-05-12,CUST-0289,Clothing,Dress,South,Cash on Delivery,1,141.86,25.0
+TXN-100129,2025-01-13,CUST-0175,electronics ,Smartwatch,Central,Digital Wallet,3,381.36,10.0
+TXN-100240,2025-08-31,CUST-0024,electronics ,Headphones, SOUTH ,Credit Card,1,211.13,10.0
+TXN-101115,2025-06-03,CUST-0133,Books & Stationery,Hardcover Novel,South,Credit Card,2,29.82,0.0
+TXN-100683,2024-03-04,CUST-0126,electronics ,Laptop,North,UPI,1,,20.0
+TXN-100483,2025-11-05,CUST-0376,home & kitchen ,Blender,North,UPI,2,104.64,0.0
+TXN-101306,2025-03-16,,BOOKS & STATIONERY,Art Supplies,Central  ,Net Banking,3,25.99,15.0
+TXN-100276,06/03/2025,CUST-0401,Clothing,Jacket,north ,Debit Card,3,180.4,5.0
+TXN-100583,2025-02-01,CUST-0446,ELECTRONICS,Bluetooth Speaker,West,UPI,4,68.83,0.0
+TXN-100204,17/11/2025,CUST-0399,Electronics,Tablet, EAST ,Credit Card,3,727.64,10.0
+TXN-100033,invalid_date,CUST-0330,Clothing,Sneakers,North,UPI,1,,10.0
+TXN-101320,31/12/2025,CUST-0414,Sports & Outdoors,Water Bottle,South,UPI,4,19.4,10.0
+TXN-100814,2024-09-05,CUST-0264, HOME & KITCHEN ,Blender,South,Net Banking,1,40.53,15.0
+TXN-100998,18/03/2025,CUST-0407,ELECTRONICS,Smartwatch,Central,Credit Card,1,438.13,
+TXN-100382,10/08/2024,CUST-0375,BOOKS & STATIONERY,Technical Guide,CENTRAL,Credit Card,3,,0.0
+TXN-101074,26/04/2025,CUST-0317,BOOKS & STATIONERY,Notebook Set,West,Credit Card,2,17.44,0.0
+TXN-101349,14/04/2024,CUST-0403,Clothing,Dress, NORTH ,Credit Card,6,77.19,20.0
+TXN-100579,17/12/2025,CUST-0324, SPORTS & OUTDOORS ,Camping Tent,East,Credit Card,2,373.91,0.0
+TXN-100888,2024-07-24,CUST-0195,Electronics,Laptop,North,Cash on Delivery,3,1589.95,15.0
+TXN-101326,2024-11-19,CUST-0061,Sports & Outdoors  ,Yoga Mat,West,Debit Card,3,53.06,15.0
+TXN-101327,17/01/2025,CUST-0076,clothing ,Jacket,North  ,Net Banking,2,73.77,15.0
+TXN-100942,2025-12-15,CUST-0007,SPORTS & OUTDOORS,Running Shoes, EAST ,Net Banking,4,63.38,20.0
+TXN-100164,06/08/2025,CUST-0065,Electronics,Headphones,North,Credit Card,1,115.46,0.0
+TXN-100910,2025-12-29,CUST-0294,Clothing  ,Dress,North,Debit Card,4,153.11,30.0
+TXN-100298,2025-10-17,CUST-0156,Sports & Outdoors,Water Bottle,West,Digital Wallet,5,17.84,0.0
+TXN-100756,2024-06-08,CUST-0318,electronics ,Laptop,East,Digital Wallet,1,787.27,25.0
+TXN-100406,2025-08-30,CUST-0113,Sports & Outdoors,Running Shoes,East,Debit Card,1,150.23,
+TXN-100969,2024-11-17,CUST-0109,Home & Kitchen,Blender,East,Net Banking,1,,20.0
+TXN-100606,23/04/2025,CUST-0148,Sports & Outdoors,Yoga Mat,NORTH,UPI,1200,42.3,10.0
+TXN-100421,2024-11-30,CUST-0329,Beauty & Personal Care,Serum,West,Credit Card,3,78.64,25.0
+TXN-100465,18/09/2024,CUST-0128,Home & Kitchen,Cookware Set,North,Credit Card,2,,20.0
+TXN-101188,2025-05-29,CUST-0144,Books & Stationery,Notebook Set,Central,UPI,1,8.64,0.0
+TXN-100940,2025-07-21,CUST-0107,Electronics,Laptop,South,Debit Card,1,1696.47,0.0
+TXN-100193,23/08/2024,CUST-0111,Electronics,Laptop,South,Net Banking,2,1424.48,0.0
+TXN-100675,2024-06-03,CUST-0400,Home & Kitchen,Coffee Maker,South,Digital Wallet,1,191.89,0.0
+TXN-100352,2025-03-11,CUST-0398,Electronics,Headphones,North,Cash on Delivery,2,160.77,15.0
+TXN-100859,25/11/2024,CUST-0051,Clothing,Jacket,South,Credit Card,1,138.66,5.0
+TXN-100064,10/10/2025,CUST-0225,Beauty & Personal Care,Perfume,South,Credit Card,-3,113.34,10.0
+TXN-101174,2024-06-21,CUST-0373,Beauty & Personal Care,Moisturizer,South,Debit Card,1,74.18,0.0
+TXN-100766,08/05/2025,CUST-0397,Electronics,Headphones,North  ,UPI,1,129.34,15.0
+TXN-101320,31/12/2025,CUST-0414,Sports & Outdoors,Water Bottle,South,UPI,4,19.4,10.0
+TXN-100262,26/06/2024,CUST-0038,Sports & Outdoors,Camping Tent,East,Debit Card,3,134.58,0.0
+TXN-100343,23/07/2025,CUST-0128,Sports & Outdoors,Water Bottle,East,Digital Wallet,6,17.85,
+TXN-101221,12/01/2024,CUST-0155,Electronics,Bluetooth Speaker,West,Debit Card,1,26706.12,
+TXN-100472,2024-04-20,CUST-0445,Home & Kitchen,Desk Lamp,South,Cash on Delivery,4,21.05,0.0
+TXN-101335,2025-12-22,CUST-0448,Books & Stationery,Technical Guide,North,Credit Card,8,57.14,20.0
+TXN-100199,17/06/2024,,Electronics,Laptop,West,Debit Card,3,1631.98,0.0
+TXN-101232,2024-08-08,CUST-0176,Home & Kitchen,Desk Lamp,East,Credit Card,-3,41.77,5.0
+TXN-100918,18/09/2025,CUST-0106,Electronics,Smartwatch,North,Credit Card,2,334.13,10.0
+TXN-100744,2025-11-05,CUST-0140,electronics ,Bluetooth Speaker,Central  ,Cash on Delivery,1,58.69,10.0
+TXN-100571,16/06/2024,CUST-0422,Clothing,T-Shirt,East,Net Banking,3,36.8,
+TXN-100219,2025-03-01,CUST-0213,Books & Stationery,Notebook Set,south ,UPI,1,20.75,25.0
+TXN-100454,18/04/2024,CUST-0231,Electronics  ,Bluetooth Speaker,East,Credit Card,2,98.65,15.0
+TXN-100031,N/A,,Beauty & Personal Care,Moisturizer,North,UPI,1,27.78,
+TXN-100057,02/01/2025,CUST-0067,Clothing,Dress,East  ,Net Banking,3,,5.0
+TXN-101211,09/05/2025,CUST-0288,beauty & personal care,Serum,North,Credit Card,2,70.14,25.0
+TXN-101386,2024-07-20,CUST-0033,electronics,Bluetooth Speaker,North,Credit Card,2,69.64,0.0
+TXN-101066,2025-11-04,CUST-0430,books & stationery ,Art Supplies,South,UPI,2,21.88,20.0
+TXN-100431,2025-10-23,CUST-0291,Books & Stationery,Hardcover Novel,East,UPI,6,37.47,30.0
+TXN-100725,2025-12-10,,electronics,Tablet,East  ,UPI,2,308.81,10.0
+TXN-101145,12/11/2024,CUST-0067,Clothing,Jeans,CENTRAL,Net Banking,3,45.95,0.0
+TXN-101006,2024-09-07,CUST-0299,Clothing  ,Jeans,Central,UPI,3,37.93,5.0
+TXN-101051,04/06/2024,CUST-0199,Beauty & Personal Care,Hair Dryer,South,Credit Card,-4,33.2,10.0
+TXN-101346,2024-05-11,CUST-0399,home & kitchen,Coffee Maker,West,UPI,4,,5.0
+TXN-101237,2024-11-09,CUST-0024,Electronics,Tablet,South,UPI,2,321.06,10.0
+TXN-101236,24/04/2025,CUST-0016,Electronics,Bluetooth Speaker,North,Debit Card,4,120.65,25.0
+TXN-100134,21/11/2024,CUST-0148,Clothing  ,Jacket,North,Digital Wallet,2,110.61,
+TXN-100621,04/11/2025,CUST-0036,beauty & personal care ,Perfume,Central,UPI,3,50.03,0.0
+TXN-101068,2025-01-05,CUST-0178,Beauty & Personal Care,Serum,Central,Digital Wallet,6,86.48,10.0
+TXN-100839,2025-09-12,CUST-0375,Clothing,Sneakers,East,Digital Wallet,2,122.6,0.0
+TXN-100100,26/05/2025,CUST-0146,Books & Stationery,Notebook Set,East,Credit Card,5,28.81,5.0
+TXN-100533,2025-12-29,CUST-0309,Clothing,Jacket,East,Credit Card,3,80.83,15.0
+TXN-100529,05/01/2024,CUST-0280,Beauty & Personal Care,Perfume,South,Cash on Delivery,3,66.97,0.0
+TXN-101347,08/10/2025,CUST-0303,Clothing,Jacket,West,Credit Card,2,172.51,10.0
+TXN-101173,10/06/2024,CUST-0279,Clothing,Jacket,east ,Debit Card,1,180.83,0.0
+TXN-101179,2025-10-22,CUST-0153,Electronics,Bluetooth Speaker,Central,Credit Card,1,30.83,0.0
+TXN-100630,2024-09-16,,Sports & Outdoors,Yoga Mat,Central,UPI,6,38.44,30.0
+TXN-101028,2024-07-28,CUST-0171,Clothing,Dress,West,Cash on Delivery,3,156.5,10.0
+TXN-100271,12/03/2025,CUST-0100,Electronics,Laptop,North,Cash on Delivery,1,,15.0
+TXN-101342,30/12/2024,CUST-0234,Sports & Outdoors,Water Bottle,North,Debit Card,3,33.07,0.0
+TXN-100627,2025-05-14,CUST-0343,Sports & Outdoors,Running Shoes,central,Cash on Delivery,2,,10.0
+TXN-101043,2024-06-30,CUST-0298,Beauty & Personal Care,Perfume,West,Cash on Delivery,4,113.33,10.0
+TXN-100977,12/02/2024,CUST-0248,Home & Kitchen,Desk Lamp,South,Debit Card,5,34.69,10.0
+TXN-100372,20/07/2025,CUST-0391,Clothing,T-Shirt,north ,Cash on Delivery,3,40.02,5.0
+TXN-100589,2024-10-27,CUST-0361,Electronics  ,Laptop,SOUTH,Debit Card,1,865.3,5.0
+TXN-100968,20/10/2025,,electronics ,Laptop,Central,UPI,3,1159.13,10.0
+TXN-101166,2025-01-06,CUST-0328,Sports & Outdoors,Yoga Mat,West,Net Banking,3,65.38,
+TXN-101147,2024-08-19,CUST-0151,beauty & personal care ,Hair Dryer,South,Debit Card,1,82.62,0.0
+TXN-100237,16/06/2025,CUST-0297,Home & Kitchen,Coffee Maker,North,Debit Card,3,49.62,0.0
+TXN-100597,2025-09-05,CUST-0251,Beauty & Personal Care,Serum, EAST ,Debit Card,1,43.0,0.0
+TXN-100963,04/12/2024,CUST-0030,Electronics,Laptop,South,UPI,2,1473.35,
+TXN-100737,2025-13-45,CUST-0321, ELECTRONICS ,Bluetooth Speaker,South,UPI,4,188.96,10.0
+TXN-101164,12/05/2025,CUST-0321,Electronics,Headphones,Central,UPI,3,99.64,0.0
+TXN-100591,23/01/2024,CUST-0285,Books & Stationery,Art Supplies,east,Credit Card,3,69.91,10.0
+TXN-100209,2024-01-20,CUST-0065,Electronics,Tablet,West,UPI,3,572.64,5.0
+TXN-101075,2024-03-03,CUST-0339,Sports & Outdoors,Running Shoes,west ,Cash on Delivery,2,128.51,0.0
+TXN-100900,2025-10-01,CUST-0035,Home & Kitchen,Air Purifier,Central,UPI,1,203.65,10.0
+TXN-100354,2025-11-02,CUST-0110,Home & Kitchen,Blender,South,Debit Card,1,61.99,30.0
+TXN-100059,08/11/2025,CUST-0127,electronics,Bluetooth Speaker,South  ,Cash on Delivery,1,96.06,0.0
+TXN-100304,2024-08-21,CUST-0145,HOME & KITCHEN,Cookware Set,North,Net Banking,-2,310.09,0.0
+TXN-100971,16/02/2024,CUST-0129,Clothing  ,Dress,Central,Net Banking,2,101.57,0.0
+TXN-100844,09/08/2025,,Clothing,Jacket,North,Credit Card,6,160.2,0.0
+TXN-101262,04/01/2025,,Clothing,Dress,East  ,UPI,1,78.39,15.0
+TXN-100569,08/03/2025,CUST-0116,Clothing,Dress,west ,Cash on Delivery,5,53.92,0.0
+TXN-101210,2024-08-30,CUST-0409,Clothing,Sneakers,West,Credit Card,1,63.77,5.0
+TXN-100368,2024-04-20,CUST-0198,Beauty & Personal Care,Hair Dryer,South,Credit Card,3,81.33,5.0
+TXN-101358,2025-05-13,CUST-0277,Home & Kitchen,Desk Lamp,North,Credit Card,2,70.29,0.0
+TXN-101198,29/07/2025,CUST-0174,BEAUTY & PERSONAL CARE,Serum,Central,UPI,1,,0.0
+TXN-101305,2025-07-09,CUST-0251,Sports & Outdoors,Camping Tent,South,Credit Card,1,,10.0
+TXN-101233,08/03/2025,CUST-0001,Electronics,Smartwatch,Central,Digital Wallet,3,95.9,0.0
+TXN-100705,2025-11-22,,CLOTHING,Dress,North,Digital Wallet,3,129.02,0.0
+TXN-100234,2025-07-13,CUST-0014,Home & Kitchen,Desk Lamp,North,Credit Card,850,43.58,0.0
+TXN-100619,14/03/2024,CUST-0129,Electronics,Tablet,North,UPI,1,575.81,5.0
+TXN-100197,2024-10-02,CUST-0067,home & kitchen,Air Purifier,EAST,Cash on Delivery,1,316.72,25.0
+TXN-101260,2024-07-22,CUST-0262,Books & Stationery,Notebook Set,West,Credit Card,5,8.64,30.0
+TXN-100082,2025-12-30,,Clothing,Jeans,South,Debit Card,3,81.77,20.0
+TXN-101405,2025-04-28,CUST-0400,ELECTRONICS,Tablet,North,Net Banking,1,,0.0
+TXN-100598,2024-06-20,CUST-0014,Home & Kitchen,Cookware Set,East,Debit Card,5,213.69,0.0
+TXN-101157,2024-11-30,CUST-0212,Electronics,Smartwatch,South,Debit Card,2,316.61,0.0
+TXN-100112,2024-04-24,,Electronics,Smartwatch,West,Credit Card,2,393.7,0.0
+TXN-101277,2024-05-29,CUST-0143,Electronics,Laptop,South,Credit Card,2,1593.28,0.0
+TXN-100781,26/07/2024,CUST-0081,Clothing  ,Jeans,Central,Cash on Delivery,10,106.08,5.0
+TXN-100984,31/01/2025,CUST-0113,Home & Kitchen,Blender,South,Debit Card,3,61.72,30.0
+TXN-100800,2024-07-12,CUST-0094,beauty & personal care,Moisturizer,East,Debit Card,1,35.42,10.0
+TXN-101266,17/07/2024,CUST-0032,Sports & Outdoors,Yoga Mat,Central,Debit Card,1,47.98,15.0
+TXN-101151,08/12/2025,CUST-0198,Electronics,Laptop,east,Credit Card,1,1588.13,10.0
+TXN-100825,12/01/2024,CUST-0131,Sports & Outdoors,Running Shoes,north ,Credit Card,3,178.81,20.0
+TXN-100383,15/04/2025,CUST-0172,Sports & Outdoors  ,Water Bottle,South,Debit Card,1,31.65,15.0
+TXN-100539,2024-03-07,CUST-0046,Electronics,Laptop,West,Credit Card,1,1729.12,0.0
+TXN-100379,2025-05-10,CUST-0400,Clothing,Jacket,North,Debit Card,1,,0.0
+TXN-101113,28/04/2024,CUST-0151, HOME & KITCHEN ,Coffee Maker,South,Debit Card,5,89.8,20.0
+TXN-100325,12/07/2024,CUST-0167,Sports & Outdoors  ,Running Shoes,South,Credit Card,5,97.63,10.0
+TXN-100362,28/09/2024,CUST-0069,electronics ,Tablet,West,Debit Card,1,722.26,10.0
+TXN-100823,31/03/2024,CUST-0202,Clothing,Jeans,West,UPI,6,59.74,0.0
+TXN-101030,22/02/2024,,Clothing,T-Shirt,South  ,Digital Wallet,3,29.09,
+TXN-100708,18/12/2025,CUST-0009,Sports & Outdoors,Running Shoes,Central,UPI,6,188.94,0.0
+TXN-100333,23/03/2025,CUST-0107,BEAUTY & PERSONAL CARE,Perfume,East,Credit Card,1,99802.05,5.0
+TXN-100430,2025-13-45,CUST-0199,Sports & Outdoors,Running Shoes,West  ,Digital Wallet,3,105.2,0.0
+TXN-101243,2024-09-27,CUST-0027,Clothing,Sneakers,South  ,Net Banking,1,140.06,5.0
+TXN-100426,2025-10-03,, SPORTS & OUTDOORS ,Running Shoes,North,Debit Card,1,77.75,
+TXN-100629,15/04/2024,CUST-0197,Home & Kitchen,Air Purifier,west ,UPI,4,209.33,0.0
+TXN-101112,26/09/2025,CUST-0167,Clothing,Dress,West,Credit Card,2,131.64,5.0
+TXN-100678,2025-02-08,CUST-0155,Home & Kitchen,Desk Lamp,SOUTH,UPI,6,23.28,0.0
+TXN-100694,2025-08-23,CUST-0092,Clothing,Jacket,west ,Credit Card,5,191.47,20.0
+TXN-100758,2024-03-18,CUST-0239,Books & Stationery,Art Supplies,South,Credit Card,2,87.77,0.0
+TXN-100255,2025-01-12,CUST-0410,Electronics,Smartwatch,WEST,Debit Card,2,160.15,
+TXN-101095,2024-12-08,CUST-0271,Home & Kitchen,Cookware Set, NORTH ,Cash on Delivery,5,249.81,15.0
+TXN-100917,2024-11-03,CUST-0095,ELECTRONICS,Smartwatch,East,Credit Card,5,336.0,0.0
+TXN-101186,2025-05-01,CUST-0390,Sports & Outdoors,Camping Tent,South,Debit Card,1,137.29,0.0
+TXN-100669,2024-03-13,CUST-0196,Clothing,Jacket, WEST ,Digital Wallet,1,167.49,0.0
+TXN-100842,2025-09-09,CUST-0397,Sports & Outdoors,Camping Tent,east ,UPI,1,221.55,0.0
+TXN-100807,25/01/2025,CUST-0045,Beauty & Personal Care,Serum,Central,Debit Card,2,85.57,10.0
+TXN-101260,2024-07-22,CUST-0262,Books & Stationery,Notebook Set,West,Credit Card,5,8.64,30.0
+TXN-100087,2025-05-27,CUST-0255,Beauty & Personal Care,Moisturizer,East,UPI,1,64.05,5.0
+TXN-100002,14/12/2025,CUST-0195,clothing,Dress,west,Credit Card,1,166.32,15.0
+TXN-100266,27/04/2025,,electronics ,Headphones,West,Digital Wallet,1,117.03,0.0
+TXN-100288,01/05/2024,CUST-0171,Clothing,Sneakers, SOUTH ,Digital Wallet,3,121.95,0.0
+TXN-100712,2025-07-16,CUST-0323,Beauty & Personal Care,Moisturizer,North,Cash on Delivery,2,25.77,
+TXN-100893,29/01/2024,CUST-0258,clothing ,Sneakers,east ,Credit Card,3,49.45,10.0
+TXN-100234,2025-07-13,CUST-0014,Home & Kitchen,Desk Lamp,North,Credit Card,850,43.58,0.0
+TXN-100979,10/09/2024,CUST-0192,Home & Kitchen,Coffee Maker, NORTH ,UPI,2,143.45,5.0
+TXN-100535,2024-01-18,CUST-0005,Electronics,Bluetooth Speaker,West,Cash on Delivery,1,195.78,20.0
+TXN-101001,27/04/2024,CUST-0115,Electronics,Bluetooth Speaker,East,Digital Wallet,-1,,0.0
+TXN-100222,2024-04-03,CUST-0028,home & kitchen,Blender,West,Credit Card,8,32.13,5.0
+TXN-100114,2025-10-27,CUST-0357,Home & Kitchen,Desk Lamp,central ,UPI,2,86.52,0.0
+TXN-100673,2025-12-19,CUST-0365,Books & Stationery,Hardcover Novel,Central,Credit Card,1,36.36,0.0
+TXN-100584,2024-10-29,CUST-0193,clothing ,Sneakers,east,Digital Wallet,1,57.63,5.0
+TXN-100175,2025-08-17,CUST-0233,Electronics  ,Headphones,north ,Debit Card,3,195.99,20.0
+TXN-100536,2025-13-45,CUST-0011,Electronics,Laptop,west ,Cash on Delivery,1,1101.21,20.0
+TXN-101079,04/02/2025,CUST-0094,home & kitchen,Desk Lamp,North,Credit Card,3,64.39,5.0
+TXN-101177,31/12/2025,CUST-0275, HOME & KITCHEN ,Cookware Set,North,Credit Card,2,76.45,5.0
+TXN-101107,09/06/2024,CUST-0027,Electronics,Headphones,South  ,Net Banking,850,28.66,5.0
+TXN-100983,2024-05-16,CUST-0292,Beauty & Personal Care,Perfume,East,Debit Card,1,119.52,20.0
+TXN-100286,TBD,CUST-0058,clothing ,T-Shirt,Central,Debit Card,4,,20.0
+TXN-100868,01/03/2024,CUST-0048,Sports & Outdoors,Camping Tent,West,UPI,8,171.59,
+TXN-100375,2025-11-17,CUST-0431,Electronics,Tablet,East,Cash on Delivery,1,699.84,5.0
+TXN-101197,2025-09-07,CUST-0183,electronics ,Laptop,Central,UPI,1,1012.55,0.0
+TXN-100032,11/07/2024,CUST-0400, BOOKS & STATIONERY ,Hardcover Novel,East,Credit Card,3,24.51,10.0
+TXN-100552,17/10/2024,CUST-0008,Electronics,Tablet,East,UPI,3,390.12,15.0
+TXN-100211,11/05/2025,CUST-0092,Beauty & Personal Care,Perfume,West,Credit Card,2,,0.0
+TXN-101047,2024-05-22,CUST-0151,electronics,Bluetooth Speaker,east ,Credit Card,2,,0.0
+TXN-100924,27/06/2024,CUST-0100,Home & Kitchen,Desk Lamp,Central,Debit Card,2,42164.55,15.0
+TXN-100810,19/04/2025,CUST-0410,Books & Stationery,Hardcover Novel,south,Credit Card,3,27.71,
+TXN-100618,2024-04-13,CUST-0212,clothing ,Jacket,North,Net Banking,4,,15.0
+TXN-100933,2024-11-02,CUST-0245,Clothing,Sneakers, EAST ,Credit Card,1,67.38,0.0
+TXN-100620,2024-09-24,CUST-0131,electronics,Smartwatch,South,Credit Card,2,105.58,10.0
+TXN-100189,2025-08-20,CUST-0128,beauty & personal care,Serum,East,UPI,2,74.71,25.0
+TXN-100711,31/01/2025,CUST-0161,Books & Stationery,Notebook Set,west,Debit Card,3,11.43,10.0
+TXN-100937,22/06/2024,CUST-0379,Books & Stationery  ,Notebook Set,North,UPI,1,21.41,15.0
+TXN-101169,27/04/2025,CUST-0221,Sports & Outdoors,Water Bottle,Central,Credit Card,4,,5.0
+TXN-101220,24/04/2024,CUST-0230,Electronics,Smartwatch,Central,Credit Card,1,199.17,0.0
+TXN-101098,2024-07-20,CUST-0079,Sports & Outdoors,Camping Tent,East,Debit Card,1,293.72,15.0
+TXN-100902,2025-11-21,CUST-0092, CLOTHING ,Sneakers,NORTH,Cash on Delivery,3,58.57,10.0
+TXN-100084,2024-12-15,CUST-0388,Electronics,Bluetooth Speaker,West,Debit Card,-2,121.41,
+TXN-100702,10/05/2025,CUST-0186,Clothing,Dress,East,UPI,5,53.56,20.0
+TXN-100049,12/01/2024,,Beauty & Personal Care,Hair Dryer,South,Digital Wallet,1,55.78,15.0
+TXN-101284,2024-06-27,CUST-0009,home & kitchen ,Blender,West,UPI,1,81.41,5.0
+TXN-100156,08/09/2024,,beauty & personal care ,Moisturizer,North,Credit Card,4,26.23,5.0
+TXN-101152,17/06/2025,CUST-0133,sports & outdoors ,Water Bottle,North,Digital Wallet,8,11.99,10.0
+TXN-101142,2024-11-15,,Sports & Outdoors,Yoga Mat, WEST ,Debit Card,1,33.22,0.0
+TXN-100975,2024-11-03,CUST-0086,Clothing,Dress,South  ,Credit Card,5,43.04,0.0
+TXN-101058,2024-02-17,CUST-0202,Electronics,Laptop,central,UPI,6,1334.4,30.0
+TXN-100808,2024-07-17,CUST-0063,Electronics,Tablet,South,UPI,2,869.7,0.0
+TXN-101230,2024-10-15,CUST-0359,Electronics  ,Smartwatch, CENTRAL ,UPI,1,93.8,0.0
+TXN-100706,13/09/2025,,Home & Kitchen,Desk Lamp,central,Credit Card,4,63.53,
+TXN-100108,2024-04-04,CUST-0336,Clothing,Jacket,South,UPI,1,173.63,10.0
+TXN-100180,2024-10-17,CUST-0272,BEAUTY & PERSONAL CARE,Perfume,South  ,Credit Card,1,116.48,10.0
+TXN-101356,2024-03-29,CUST-0048,Electronics,Headphones,south ,UPI,2,106.98,0.0
+TXN-101247,2024-08-21,CUST-0354,Home & Kitchen,Desk Lamp,West,Credit Card,6,69.18,0.0
+TXN-101041,2025-11-03,CUST-0236,Electronics,Smartwatch,North,UPI,1,320.8,5.0
+TXN-100950,31/02/2025,CUST-0082,Clothing,Jacket,North,UPI,4,196.77,20.0
+TXN-100817,05/05/2024,CUST-0317,SPORTS & OUTDOORS,Camping Tent,NORTH,Debit Card,1,,15.0
+TXN-100364,2024-02-08,CUST-0150,Electronics,Tablet,Central,UPI,1,878.03,0.0
+TXN-101178,30/01/2025,CUST-0226,CLOTHING,Sneakers,North,UPI,10,,25.0
+TXN-101199,2025-07-26,CUST-0191,Clothing,Jeans,West,UPI,3,44.31,15.0
+TXN-100347,12/03/2025,CUST-0218,Books & Stationery,Notebook Set,East,UPI,3,23.46,5.0
+TXN-101011,2024-10-04,CUST-0176,BEAUTY & PERSONAL CARE,Moisturizer,Central,Debit Card,1200,55.72,0.0
+TXN-100615,02/11/2024,CUST-0353,Clothing,T-Shirt,East,UPI,3,39.28,20.0
+TXN-100966,2025-03-23,CUST-0069,Home & Kitchen,Air Purifier,EAST,Cash on Delivery,4,258.21,15.0
+TXN-101274,02/08/2024,CUST-0127,Home & Kitchen,Coffee Maker,South,Digital Wallet,5,37.56,5.0
+TXN-100590,2025-06-20,CUST-0379,Electronics,Bluetooth Speaker,North,UPI,2,86.83,0.0
+TXN-101289,2025-06-01,CUST-0288,Clothing,Jeans,South,Credit Card,8,43.8,5.0
+TXN-100632,2024-07-19,CUST-0308,Sports & Outdoors,Water Bottle,east ,Credit Card,2,27.52,20.0
+TXN-100244,2024-02-19,CUST-0158,Home & Kitchen,Desk Lamp,NORTH,Debit Card,2,58.2,
+TXN-101375,2024-03-28,CUST-0030,Books & Stationery,Art Supplies,East,Debit Card,1,56.87,0.0
+TXN-100049,12/01/2024,,Beauty & Personal Care,Hair Dryer,South,Digital Wallet,1,55.78,15.0
+TXN-100765,2024-02-23,,Books & Stationery,Technical Guide,NORTH,Net Banking,3,42.96,0.0
+TXN-100988,2025-03-23,CUST-0040,Electronics,Headphones,West  ,Credit Card,3,245.79,0.0
+TXN-100412,2025-02-18,CUST-0422,Beauty & Personal Care,Perfume,North,Digital Wallet,2,94.79,0.0
+TXN-100785,2025-07-04,CUST-0415, BOOKS & STATIONERY ,Technical Guide,West,Cash on Delivery,150,37.46,0.0
+TXN-101226,19/07/2024,CUST-0386,Sports & Outdoors,Running Shoes,West,UPI,1,191.31,0.0
+TXN-100309,2024-03-18,CUST-0395,Clothing,Jeans,West,Debit Card,3,118.73,
+TXN-100882,25/04/2024,CUST-0041,home & kitchen,Coffee Maker,East,Digital Wallet,4,148.78,10.0
+TXN-100399,28/07/2024,,Clothing,Jeans,South,Credit Card,3,47.98,15.0
+TXN-100371,2025-11-19,CUST-0323,Beauty & Personal Care,Hair Dryer,North,UPI,1,123.52,20.0
+TXN-100055,invalid_date,,Beauty & Personal Care,Serum,North,Credit Card,2,67.91,10.0
+TXN-101339,05/06/2025,CUST-0406,Sports & Outdoors,Yoga Mat,South,UPI,3,18.15,
+TXN-101183,24/11/2024,CUST-0391,Electronics,Tablet,West,Debit Card,3,193.27,
+TXN-100313,2025-01-02,CUST-0001,electronics ,Bluetooth Speaker,north ,Credit Card,2,136.55,25.0
+TXN-100922,10/12/2024,CUST-0033,Sports & Outdoors,Water Bottle,North,Debit Card,5,35.89,0.0
+TXN-100110,2025-10-17,CUST-0034,Books & Stationery,Art Supplies, EAST ,Cash on Delivery,2,24.04,5.0
+TXN-100719,2024-05-14,CUST-0128,Beauty & Personal Care,Serum,EAST,Credit Card,-3,26.53,
+TXN-100692,2024-05-19,CUST-0167,Sports & Outdoors,Camping Tent,North,Credit Card,-4,,10.0
+TXN-100101,2025-12-08,,Books & Stationery,Art Supplies,Central,Debit Card,3,61.4,0.0
+TXN-101126,N/A,CUST-0278,Home & Kitchen,Coffee Maker,EAST,Net Banking,2,,10.0
+TXN-100670,2024-04-27,CUST-0037,Clothing,Jacket,North,Credit Card,2,157.42,0.0
+TXN-101376,03/05/2025,CUST-0203, ELECTRONICS ,Laptop,west ,Credit Card,4,1002.83,5.0
+TXN-100267,2025-10-13,CUST-0304,Clothing,Jacket,West,UPI,2,104.47,10.0
+TXN-100679,2025-11-04,CUST-0100, ELECTRONICS ,Headphones,Central,Cash on Delivery,1,167.12,0.0
+TXN-100297,2025-06-14,CUST-0017,Books & Stationery  ,Notebook Set,North,Digital Wallet,8,31.97,0.0
+TXN-100530,2024-07-17,CUST-0315,Clothing,Dress,East,Debit Card,10,88.49,0.0
+TXN-100945,12/07/2025,CUST-0382,Clothing,T-Shirt,Central,Digital Wallet,3,19.26,10.0
+TXN-101014,13/05/2025,CUST-0160,books & stationery,Notebook Set,West,UPI,2,22.26,0.0
+TXN-100951,07/09/2025,,HOME & KITCHEN,Blender,South,Debit Card,1,126.77,10.0
+TXN-100378,02/01/2024,CUST-0340,Clothing,T-Shirt,West,Debit Card,3,27.31,10.0
+TXN-100287,02/03/2024,CUST-0437,Electronics,Laptop,West,Credit Card,1,,5.0
+TXN-100202,2024-03-15,,Books & Stationery,Technical Guide,East,Digital Wallet,1,83.86,0.0
+TXN-100731,06/04/2024,CUST-0231,Clothing,Dress,East,UPI,2,181.05,5.0
+TXN-100127,2025-07-11,CUST-0336,Clothing,Dress,South,UPI,4,176.99,15.0
+TXN-100328,2025-04-22,CUST-0277,Home & Kitchen,Coffee Maker,EAST,UPI,1,39.45,5.0
+TXN-100293,2024-11-07,CUST-0381,books & stationery,Notebook Set,South,Digital Wallet,3,26.23,10.0
+TXN-100549,2024-01-06,CUST-0007, BEAUTY & PERSONAL CARE ,Perfume, WEST ,Credit Card,2,52008.0,0.0
+TXN-100728,28/05/2024,CUST-0419,Electronics,Laptop,North,Cash on Delivery,5,1372.07,25.0
+TXN-100909,20/07/2025,CUST-0436,Clothing,Jeans,WEST,UPI,8,,0.0
+TXN-100356,01/10/2024,CUST-0259,Home & Kitchen  ,Cookware Set, SOUTH ,Credit Card,3,115.35,10.0
+TXN-100171,2024-11-20,CUST-0161,Clothing,Sneakers,central,Cash on Delivery,3,159.53,5.0
+TXN-100967,2024-11-14,CUST-0184,Books & Stationery,Hardcover Novel,North,Net Banking,1,,
+TXN-101134,17/05/2024,CUST-0345,Beauty & Personal Care,Moisturizer,West,Credit Card,1,32.41,20.0
+TXN-100652,2025-06-29,CUST-0191,Sports & Outdoors,Water Bottle,East,UPI,3,11.57,0.0
+TXN-100210,2025-09-06,CUST-0086,Home & Kitchen  ,Air Purifier,East,Digital Wallet,3,196.42,10.0
+TXN-101398,2025-06-07,CUST-0069,Books & Stationery,Art Supplies,West,Credit Card,2,52.75,10.0
+TXN-100141,22/08/2025,,Home & Kitchen,Blender,North,Net Banking,2,106.88,0.0
+TXN-101084,17/10/2024,CUST-0127,Sports & Outdoors,Yoga Mat,East  ,Debit Card,1,53.84,20.0
+TXN-100991,2025-07-15,CUST-0403,Home & Kitchen  ,Air Purifier,Central  ,UPI,1,313.75,20.0
+TXN-100651,2024-04-22,CUST-0239,Clothing,Jeans,South,Cash on Delivery,1,118.91,0.0
+TXN-101189,2025-12-17,CUST-0235,Electronics,Smartwatch,Central,Cash on Delivery,3,338.97,15.0
+TXN-101353,2024-09-05,CUST-0032,Clothing,Jacket,West,Credit Card,1,179.25,
+TXN-100486,2025-04-18,CUST-0152,clothing,Jeans,South,Credit Card,3,100.0,10.0
+TXN-100528,2024-03-19,CUST-0158,Books & Stationery,Art Supplies, CENTRAL ,Digital Wallet,1,,15.0
+TXN-100200,unknown,CUST-0301,Clothing,Jacket, EAST ,Cash on Delivery,4,116.81,0.0
+TXN-100890,27/04/2025,CUST-0065,Beauty & Personal Care,Moisturizer,West,Debit Card,1,35.99,0.0
+TXN-100845,2024-11-26,CUST-0335,electronics,Headphones,West,Debit Card,5,209.01,15.0
+TXN-101069,28/04/2024,CUST-0191,electronics ,Laptop,Central,Debit Card,4,1392.56,5.0
+TXN-101206,2025-05-13,CUST-0216,Electronics,Smartwatch,North,Digital Wallet,2,183.82,10.0
+TXN-101055,2025-04-07,CUST-0081,Clothing,Dress,Central,UPI,1,86.43,0.0
+TXN-100011,2025-02-11,CUST-0219,Clothing,T-Shirt,West,Credit Card,2,14.96,20.0
+TXN-100148,2024-09-13,CUST-0429,home & kitchen ,Cookware Set,South,UPI,1,310.62,0.0
+TXN-100722,2024-06-21,CUST-0018,Clothing,Dress,West  ,UPI,1,47.64,20.0
+TXN-100283,2025-10-04,CUST-0153,Electronics  ,Laptop,East,Digital Wallet,850,742.84,
+TXN-100299,14/06/2024,CUST-0417,beauty & personal care ,Hair Dryer, SOUTH ,Credit Card,2,58.81,0.0
+TXN-100614,2025-05-02,CUST-0280,books & stationery,Art Supplies,East,UPI,5,,
+TXN-100292,2024-05-04,CUST-0162,Electronics,Bluetooth Speaker,West,Debit Card,3,151.9,5.0
+TXN-100650,2024-07-02,CUST-0128,Electronics,Headphones,CENTRAL,Credit Card,1,35.63,15.0
+TXN-100599,27/12/2025,CUST-0247,books & stationery,Art Supplies,west ,Debit Card,1,60.26,15.0
+TXN-101044,2025-01-22,CUST-0109,Beauty & Personal Care,Serum,west ,Cash on Delivery,1,81.1,0.0
+TXN-100553,invalid_date,CUST-0123,Electronics,Tablet,south ,Credit Card,4,,
+TXN-101299,2025-10-11,CUST-0322,Beauty & Personal Care,Serum,central,Debit Card,-3,70.2,0.0
+TXN-100130,14/08/2025,CUST-0132,home & kitchen ,Air Purifier,SOUTH,Credit Card,1,132.64,
+TXN-101062,01/01/2025,,Home & Kitchen,Desk Lamp,NORTH,UPI,1,36.85,5.0
+TXN-100332,2024-11-16,CUST-0018,Electronics,Laptop,North,Net Banking,2,546.93,10.0
+TXN-100324,09/07/2025,CUST-0157,Home & Kitchen,Coffee Maker,south,Credit Card,6,71.29,0.0
+TXN-100681,01/01/2025,,Electronics,Headphones,South  ,UPI,3,186.63,10.0
+TXN-100479,2025-10-16,CUST-0362,home & kitchen,Blender,central ,Debit Card,1,41.64,10.0
+TXN-100562,2025-03-06,CUST-0071,Clothing,Jacket,West,Debit Card,1,135.77,25.0
+TXN-100136,2025-03-06,CUST-0363,Electronics,Bluetooth Speaker,North,Credit Card,1,101.88,5.0
+TXN-100507,N/A,CUST-0365,Clothing,Sneakers,West,Debit Card,1,101.4,5.0
+TXN-100514,21/07/2025,CUST-0377,Clothing,Jeans,CENTRAL,Debit Card,1,101.7,5.0
+TXN-101372,2025-08-18,CUST-0315,Books & Stationery,Technical Guide,Central,Digital Wallet,-4,45.17,0.0
+TXN-100436,23/12/2024,CUST-0386,Electronics,Smartwatch,Central,UPI,2,113.56,5.0
+TXN-100874,15/08/2025,CUST-0059,Clothing  ,T-Shirt,Central,Credit Card,6,28.91,0.0
+TXN-100438,09/02/2025,CUST-0230, HOME & KITCHEN ,Cookware Set,West,Net Banking,3,208.19,
+TXN-100753,16/11/2025,CUST-0331, CLOTHING ,Jeans,South,Net Banking,1,78.33,
+TXN-100666,2024-07-19,CUST-0197,Beauty & Personal Care,Hair Dryer,west ,UPI,3,,10.0
+TXN-100159,2024-01-11,CUST-0199,beauty & personal care ,Moisturizer,South,Credit Card,4,69.36,0.0
+TXN-101254,2024-12-04,CUST-0243,Home & Kitchen,Coffee Maker,North,Credit Card,1,107.31,0.0
+TXN-101293,2025-08-02,CUST-0091,HOME & KITCHEN,Desk Lamp,North,Net Banking,150,48.24,0.0
+TXN-100576,06/08/2024,CUST-0254,Home & Kitchen,Air Purifier,West,Credit Card,3,281.4,15.0
+TXN-100353,2025-02-06,,home & kitchen ,Air Purifier,South  ,Credit Card,2,85.43,25.0
+TXN-100938,2025-01-18,CUST-0146,Electronics,Headphones,South,Credit Card,2,88.57,15.0
+TXN-101296,2025-05-12,CUST-0449,Clothing,T-Shirt,South,UPI,1,22.86,0.0
+TXN-101393,12/09/2025,CUST-0139,Electronics,Smartwatch,East,Cash on Delivery,2,396.05,0.0
+TXN-101301,2025-03-13,CUST-0058,Electronics,Tablet,Central  ,Credit Card,8,409.66,5.0
+TXN-100592,2025-02-11,CUST-0346,Clothing,T-Shirt,South,Debit Card,1,13.42,10.0
+TXN-100665,07/01/2024,CUST-0066,clothing ,Jacket,north,Debit Card,3,119.48,10.0
+TXN-100196,2025-06-25,CUST-0203,Electronics,Tablet,East,Digital Wallet,4,628.67,0.0
+TXN-101241,2024-01-26,CUST-0192,Sports & Outdoors,Water Bottle,West,Cash on Delivery,1,30.82,
+TXN-101049,2025-08-18,CUST-0038,Sports & Outdoors,Camping Tent,north,Credit Card,1,290.06,
+TXN-100439,2025-06-20,CUST-0007,Beauty & Personal Care,Serum,North,Debit Card,4,,25.0
+TXN-101266,17/07/2024,CUST-0032,Sports & Outdoors,Yoga Mat,Central,Debit Card,1,47.98,15.0
+TXN-100644,2025-05-14,CUST-0330,Electronics,Smartwatch,Central,UPI,1,135.48,5.0
+TXN-100097,2025-10-17,,clothing ,Dress,Central,Digital Wallet,2,154.47,20.0
+TXN-100585,01/12/2025,CUST-0036,Books & Stationery,Notebook Set,South,Credit Card,1,26.34,25.0
+TXN-101215,2024-10-21,CUST-0023,Clothing,Jeans,north,Cash on Delivery,4,79.06,10.0
+TXN-100157,2025-07-18,CUST-0445,Clothing,T-Shirt,east ,Credit Card,3,27.31,25.0
+TXN-100420,08/08/2024,CUST-0076,Books & Stationery,Hardcover Novel,South,Digital Wallet,3,32.33,25.0
+TXN-100411,2024-01-05,CUST-0245,Beauty & Personal Care,Perfume,East,Credit Card,3,157.49,10.0
+TXN-101223,unknown,CUST-0057,Sports & Outdoors  ,Water Bottle,EAST,Credit Card,1,14.02,10.0
+TXN-100478,2025-12-26,CUST-0112,Home & Kitchen,Blender,Central,UPI,5,79.53,15.0
+TXN-100515,10/05/2024,CUST-0126,Clothing,Jacket,South,UPI,4,227.63,0.0
+TXN-101286,23/05/2025,CUST-0182,Books & Stationery,Art Supplies,West,UPI,2,37.63,0.0
+TXN-101286,23/05/2025,CUST-0182,Books & Stationery,Art Supplies,West,UPI,2,37.63,0.0
+TXN-101119,2024-04-10,CUST-0211,Clothing,Jacket,Central,Credit Card,1,169.36,0.0
+TXN-100448,2025-04-27,CUST-0140,Home & Kitchen,Coffee Maker,Central,UPI,1,76.04,0.0
+TXN-100179,2025-07-06,CUST-0413,Sports & Outdoors,Water Bottle,Central,Credit Card,5,40.68,5.0
+TXN-100391,04/07/2024,CUST-0075,Home & Kitchen,Air Purifier,central ,UPI,1,144.85,10.0
+TXN-101290,14/01/2025,CUST-0207,Home & Kitchen,Coffee Maker,Central,Debit Card,1,,0.0
+TXN-101308,2024-09-05,CUST-0295,beauty & personal care,Perfume,Central,Debit Card,4,45.26,10.0
+TXN-101367,2025-10-27,CUST-0242,Electronics,Headphones,North,Debit Card,4,126.51,10.0
+TXN-101048,18/12/2024,CUST-0166,Beauty & Personal Care,Serum,North,Digital Wallet,2,39.42,20.0
+TXN-101143,25/04/2024,CUST-0097,Sports & Outdoors,Water Bottle, WEST ,Debit Card,1,16.66,5.0
+TXN-100635,30/05/2024,CUST-0232, ELECTRONICS ,Tablet, WEST ,Digital Wallet,5,508.24,5.0
+TXN-100866,2024-11-28,CUST-0427,books & stationery ,Technical Guide,East,Credit Card,2,37.71,5.0
+TXN-100788,2025-10-19,,clothing ,Jacket,North,Net Banking,1,238.63,0.0
+TXN-100745,2025-04-15,CUST-0018,Home & Kitchen  ,Desk Lamp,South,Cash on Delivery,1,87.49,
+TXN-100860,2024-04-23,,HOME & KITCHEN,Coffee Maker,North,Digital Wallet,1,213.5,5.0
+TXN-100295,17/06/2025,CUST-0333,Sports & Outdoors,Yoga Mat,west,Credit Card,3,42.51,0.0
+TXN-100545,18/07/2025,, ELECTRONICS ,Laptop,South,UPI,1,84063.27,0.0
+TXN-101363,2024-06-09,CUST-0104,Home & Kitchen,Coffee Maker,West,Credit Card,4,238.13,0.0
+TXN-100089,2024-03-08,CUST-0102,Electronics,Smartwatch,NORTH,Credit Card,6,145.25,20.0
+TXN-101032,27/01/2024,CUST-0200,Beauty & Personal Care,Perfume,east,Digital Wallet,3,41.71,0.0
+TXN-101380,2024-10-25,CUST-0256,Clothing,Dress,South,Cash on Delivery,2,124.64,0.0
+TXN-100577,2025-03-27,CUST-0100,Books & Stationery,Art Supplies,West,Cash on Delivery,3,,25.0
+TXN-100907,2024-09-05,CUST-0310,Home & Kitchen,Desk Lamp, EAST ,Credit Card,1,30.46,
+TXN-101388,2025-10-05,CUST-0440,Clothing,Jacket,east,Debit Card,1,,10.0
+TXN-101092,2024-02-24,CUST-0177,Beauty & Personal Care,Serum,Central,Net Banking,8,67.47,0.0
+TXN-100944,31/02/2025,CUST-0043,Clothing,Dress,North,Digital Wallet,1,150.86,10.0
+TXN-100291,2024-06-02,CUST-0398,sports & outdoors ,Running Shoes,North,Credit Card,10,105.57,
+TXN-100346,2024-01-15,CUST-0022,Sports & Outdoors  ,Running Shoes,west,UPI,1,57.86,
+TXN-101019,2024-08-01,CUST-0366,Electronics,Bluetooth Speaker,South,Credit Card,1,76.48,15.0
+TXN-100349,19/07/2025,CUST-0018, HOME & KITCHEN ,Air Purifier,South,UPI,10,273.58,5.0
+TXN-100568,30/03/2024,CUST-0422,Electronics,Laptop,South,Credit Card,1,1782.06,15.0
+TXN-100553,invalid_date,CUST-0123,Electronics,Tablet,south ,Credit Card,4,,
+TXN-101059,N/A,CUST-0295,home & kitchen ,Coffee Maker,West,Credit Card,4,235.74,15.0
+TXN-100600,2025-02-06,,home & kitchen,Cookware Set,SOUTH,UPI,1,,0.0
+TXN-100459,30/05/2025,CUST-0284,Sports & Outdoors,Camping Tent,East,Credit Card,4,130.9,5.0
+TXN-100376,2024-01-11,CUST-0447,Electronics,Tablet,East,Credit Card,4,426.74,0.0
+TXN-100334,2024-05-11,CUST-0271,Sports & Outdoors,Water Bottle,east,Digital Wallet,2,10.39,0.0
+TXN-100757,2025-06-08,CUST-0106,Clothing,T-Shirt,West,Credit Card,3,24.38,0.0
+TXN-101324,2024-07-24,CUST-0047,Sports & Outdoors,Yoga Mat,East,Net Banking,1,65.98,0.0
+TXN-100712,2025-07-16,CUST-0323,Beauty & Personal Care,Moisturizer,North,Cash on Delivery,2,25.77,
+TXN-101390,2024-12-12,CUST-0309,Electronics,Tablet, CENTRAL ,UPI,2,246.85,0.0
+TXN-100567,2025-12-13,CUST-0278,Beauty & Personal Care,Hair Dryer,north ,Credit Card,1,119.27,15.0
+TXN-100329,2024-02-05,CUST-0158,home & kitchen,Coffee Maker,North,Credit Card,6,66.86,0.0
+TXN-100319,2024-04-17,CUST-0041, CLOTHING ,Jacket,East,Credit Card,2,230.1,10.0
+TXN-101303,07/11/2025,CUST-0156, BEAUTY & PERSONAL CARE ,Serum,east ,Credit Card,5,42.23,0.0
+TXN-100953,2025-08-17,,Clothing,Jacket,West,Net Banking,2,69.13,15.0
+TXN-100013,2024-12-21,CUST-0441,beauty & personal care,Hair Dryer,North,UPI,1,85.22,10.0
+TXN-100172,2025-03-28,CUST-0296,Home & Kitchen,Desk Lamp,East,Credit Card,2,35.53,10.0
+TXN-100261,03/06/2025,CUST-0393,electronics ,Laptop,Central,Cash on Delivery,4,1291.79,0.0
+TXN-100820,2024-06-10,CUST-0224,CLOTHING,Jeans,South,Credit Card,2,51.86,0.0
+TXN-100172,2025-03-28,CUST-0296,Home & Kitchen,Desk Lamp,East,Credit Card,2,35.53,10.0
+TXN-100797,14/12/2024,CUST-0123,Electronics,Laptop,East,UPI,1,644.61,
+TXN-100139,2024-08-06,CUST-0118,Sports & Outdoors,Camping Tent,West,UPI,3,,25.0
+TXN-100550,05/04/2024,,Clothing,T-Shirt,West,UPI,2,36.7,0.0
+TXN-100616,24/09/2025,CUST-0187,Beauty & Personal Care,Perfume,North,Net Banking,1,60.09,5.0
+TXN-100846,2024-04-02,CUST-0042, SPORTS & OUTDOORS ,Running Shoes,West,Cash on Delivery,3,170.58,0.0
+TXN-100778,2024-11-22,CUST-0174,Electronics,Laptop,East,Cash on Delivery,2,1390.58,0.0
+TXN-100559,2024-03-31,CUST-0123,home & kitchen,Blender,South,Credit Card,8,87.0,0.0
+TXN-100140,17/05/2025,,Electronics,Laptop,north,Debit Card,1,502.17,15.0
+TXN-101310,2025-09-20,CUST-0405,Books & Stationery  ,Technical Guide,west ,UPI,1,56.91,20.0
+TXN-101024,13/06/2024,CUST-0141,Home & Kitchen,Coffee Maker,central,UPI,2,120.75,0.0
+TXN-100225,2025-05-13,CUST-0033,Clothing,Jeans,South,UPI,2,80.19,10.0
+TXN-100964,2024-06-28,CUST-0223,Electronics,Smartwatch, CENTRAL ,Debit Card,1,427.63,5.0
+TXN-100410,2025-02-24,CUST-0341,Books & Stationery,Hardcover Novel,south,Cash on Delivery,1,75296.52,
+TXN-100326,2025-01-14,CUST-0429,Beauty & Personal Care,Hair Dryer,North,Cash on Delivery,2,33.77,20.0
+TXN-100300,20/01/2024,CUST-0356, BEAUTY & PERSONAL CARE ,Perfume,South,UPI,6,78.12,0.0
+TXN-100994,10/08/2025,CUST-0088,Electronics,Bluetooth Speaker,North,Credit Card,1,102.95,0.0
+TXN-101033,19/01/2025,CUST-0233,Home & Kitchen,Blender,east,Digital Wallet,3,166.93,5.0
+TXN-100671,2025-02-15,,electronics,Smartwatch,North,Credit Card,1,167.58,25.0
+TXN-100226,2025-02-19,CUST-0098,Books & Stationery,Art Supplies,South,Net Banking,3,51.23,
+TXN-100947,2025-10-04,CUST-0324,beauty & personal care ,Hair Dryer,east,Credit Card,2,,0.0
+TXN-101270,2025-04-29,CUST-0094,Home & Kitchen,Cookware Set,Central,UPI,-1,148.19,10.0
+TXN-100574,2024-11-11,CUST-0062,Beauty & Personal Care,Hair Dryer,West,Net Banking,2,109.91,10.0
+TXN-100504,09/04/2025,CUST-0318,home & kitchen ,Cookware Set, EAST ,Credit Card,2,142.05,0.0
+TXN-101038,2025-09-27,CUST-0417,Clothing,Jeans,North,Cash on Delivery,2,62.24,30.0
+TXN-100004,2024-01-24,CUST-0049,beauty & personal care ,Serum,North,Digital Wallet,1,79.28,0.0
+TXN-100072,2025-01-09,,Clothing,Jeans,West,Debit Card,5,,15.0
+TXN-100468,09/12/2025,CUST-0418,Books & Stationery,Hardcover Novel,Central,Credit Card,2,26.8,5.0
+TXN-100322,2024-05-26,CUST-0043,Home & Kitchen,Blender,West,Net Banking,4,112.21,5.0
+TXN-100006,2025-06-19,CUST-0070,Books & Stationery,Art Supplies,Central,Cash on Delivery,1,,
+TXN-100974,2024-09-09,CUST-0078,Books & Stationery,Technical Guide,East  ,Credit Card,8,63.42,0.0
+TXN-100548,02/12/2024,,electronics ,Bluetooth Speaker,East,Debit Card,3,,10.0
+TXN-100648,2025-05-08,CUST-0107,Home & Kitchen,Air Purifier,East,UPI,8,133.2,10.0
+TXN-100040,2025-08-07,CUST-0149,Beauty & Personal Care,Moisturizer,West,UPI,4,24.3,20.0
+TXN-100543,2025-05-07,CUST-0245,Sports & Outdoors,Running Shoes,west ,Cash on Delivery,1,194.25,0.0
+TXN-100243,2025-13-45,CUST-0126,Electronics,Laptop,Central  ,Credit Card,4,1311.93,0.0
+TXN-100137,2025-12-30,CUST-0212,Books & Stationery,Art Supplies,east,Digital Wallet,1,31.77,15.0
+TXN-100603,2025-04-12,CUST-0129,Books & Stationery,Hardcover Novel,east ,Credit Card,1,22.45,0.0
+TXN-100773,01/03/2025,CUST-0014,Home & Kitchen,Cookware Set,West,Net Banking,1,348.73,0.0
+TXN-100847,2025-05-12,CUST-0391,Clothing,T-Shirt,South,Debit Card,2,46436.05,
+TXN-101091,30/07/2025,CUST-0347,Clothing,Jeans,North,Credit Card,2,74.18,0.0
+TXN-101366,2024-10-10,CUST-0028,Home & Kitchen,Desk Lamp,East,Debit Card,1,19.57,0.0
+TXN-100582,02/03/2024,CUST-0176,Home & Kitchen,Cookware Set,East,Debit Card,2,161.62,20.0
+TXN-100316,2024-04-22,CUST-0192,CLOTHING,Sneakers,Central,UPI,1,146.14,
+TXN-100789,2025-01-05,CUST-0348,Sports & Outdoors,Water Bottle,East,UPI,1,14.35,0.0
+TXN-101389,2025-04-28,CUST-0116,Books & Stationery,Technical Guide, SOUTH ,Credit Card,4,62.77,25.0
+TXN-100377,30/07/2024,CUST-0261,books & stationery ,Technical Guide,East,Credit Card,1,40.52,10.0
+TXN-100315,2025-01-11,CUST-0446,Clothing,Jacket, CENTRAL ,Credit Card,2,141.66,5.0
+TXN-100443,2025-02-20,CUST-0092,beauty & personal care,Perfume,East,Credit Card,3,96.53,10.0
+TXN-100320,2025-03-01,,Books & Stationery,Hardcover Novel,North,Credit Card,2,24.71,10.0
+TXN-100179,2025-07-06,CUST-0413,Sports & Outdoors,Water Bottle,Central,Credit Card,5,40.68,5.0
+TXN-100794,2025-09-12,CUST-0391,Electronics,Tablet,South  ,UPI,8,458.4,10.0
+TXN-101133,2025-12-31,CUST-0336,Electronics,Laptop,EAST,Debit Card,1,1715.9,20.0
+TXN-100425,2024-04-22,CUST-0214,Home & Kitchen,Blender, WEST ,Debit Card,1,111.14,0.0
+TXN-100554,27/10/2024,CUST-0093,Books & Stationery,Notebook Set,North,UPI,4,15.12,0.0
+TXN-100595,2025-12-07,CUST-0049,Electronics,Smartwatch,East  ,Net Banking,1,254.51,0.0
+TXN-100894,2024-03-22,CUST-0066,electronics,Laptop,North,Net Banking,4,754.15,5.0
+TXN-100317,2025-08-25,CUST-0328,clothing,Dress,East,Debit Card,3,89.6,15.0
+TXN-101218,2024-03-30,CUST-0230,Home & Kitchen  ,Coffee Maker, SOUTH ,UPI,1,230.59,5.0
+TXN-101165,24/09/2025,CUST-0023,Electronics,Headphones,East,Credit Card,2,37.81,10.0
+TXN-100228,20/06/2024,CUST-0363,Home & Kitchen,Cookware Set,South,UPI,8,122.44,5.0
+TXN-100715,06/11/2024,CUST-0211, SPORTS & OUTDOORS ,Water Bottle, WEST ,Credit Card,2,13.7,0.0
+TXN-100811,02/12/2025,CUST-0294,ELECTRONICS,Headphones,West,Cash on Delivery,1,151.08,15.0
+TXN-100980,18/04/2024,CUST-0255,electronics,Laptop,North,Credit Card,1,451.34,15.0
+TXN-101076,20/02/2025,CUST-0073,CLOTHING,Sneakers,South  ,Digital Wallet,1,122.05,25.0
+TXN-100067,08/01/2025,CUST-0231,Home & Kitchen,Cookware Set,West,Credit Card,2,102.38,0.0
+TXN-100394,2024-05-16,CUST-0232, BEAUTY & PERSONAL CARE ,Serum,West  ,Cash on Delivery,5,82.89,20.0
+TXN-100580,2024-06-28,CUST-0194,clothing,Jeans,Central,Cash on Delivery,3,,0.0
+TXN-100990,21/02/2024,CUST-0325, SPORTS & OUTDOORS ,Camping Tent,West,Digital Wallet,3,415.61,0.0
+TXN-100212,2024-02-21,CUST-0048,home & kitchen,Coffee Maker,North,Cash on Delivery,2,212.35,15.0
+TXN-101160,27/02/2025,CUST-0409,Beauty & Personal Care,Hair Dryer,north,Credit Card,2,49.81,5.0
+TXN-100782,06/06/2024,CUST-0138,Books & Stationery,Hardcover Novel,East,Credit Card,1,15.84,10.0
+TXN-100537,invalid_date,CUST-0372,home & kitchen ,Air Purifier,Central,Debit Card,3,96.5,5.0
+TXN-100775,2024-12-14,CUST-0367,electronics,Bluetooth Speaker,South,UPI,2,172.69,20.0
+TXN-100662,2025-12-24,CUST-0099,Sports & Outdoors,Camping Tent,North,Debit Card,1,338.51,0.0
+TXN-100086,2025-08-12,CUST-0218,Electronics,Bluetooth Speaker,West,Credit Card,1,184.86,20.0
+TXN-101350,2025-06-03,CUST-0047,ELECTRONICS,Tablet,Central,Net Banking,2,206.96,5.0
+TXN-101217,2025-08-21,CUST-0064,Clothing,Jacket,East  ,Digital Wallet,3,86.51,0.0
+TXN-100916,2024-11-27,CUST-0262,Books & Stationery,Hardcover Novel,North  ,Debit Card,6,22.43,5.0
+TXN-100661,2025-04-18,CUST-0119,Clothing,Sneakers,NORTH,Debit Card,2,151.96,10.0
+TXN-101351,2025-12-24,CUST-0308,Sports & Outdoors,Yoga Mat,North,Debit Card,150,33.08,0.0
+TXN-100631,2025-01-18,CUST-0161,BOOKS & STATIONERY,Notebook Set,East,UPI,2,19.73,0.0
+TXN-101034,19/11/2024,CUST-0340,Books & Stationery,Hardcover Novel,North,Debit Card,-4,33.13,10.0
+TXN-101400,2024-07-28,CUST-0099,Clothing,Dress,north,Credit Card,4,81.71,5.0
+TXN-101093,23/12/2024,CUST-0182,Clothing,Sneakers,central,Credit Card,1,78.57,0.0
+TXN-100274,2024-12-13,CUST-0409,Home & Kitchen,Cookware Set,North,UPI,1,329.47,10.0
+TXN-100723,2025-09-29,CUST-0261,Electronics,Tablet,West,UPI,1,812.75,0.0
+TXN-100363,invalid_date,CUST-0298,Electronics,Bluetooth Speaker,North  ,UPI,1,202.12,10.0
+TXN-100623,2024-05-16,CUST-0321,Books & Stationery,Technical Guide,West,Digital Wallet,8,69.25,0.0
+TXN-100003,2025-05-19,CUST-0306,sports & outdoors ,Running Shoes,South,Debit Card,2,74.67,5.0
+TXN-100007,17/10/2024,CUST-0171,Beauty & Personal Care,Moisturizer,south ,UPI,1,57.0,25.0
+TXN-100312,2025-10-31,CUST-0333,CLOTHING,Sneakers,West,Digital Wallet,1,88.31,
+TXN-101168,18/11/2025,CUST-0412,Home & Kitchen,Blender,south,Credit Card,3,174.58,0.0
+TXN-100939,11/10/2025,CUST-0004,Sports & Outdoors,Water Bottle,South,Net Banking,5,25.21,20.0
+TXN-100917,2024-11-03,CUST-0095,ELECTRONICS,Smartwatch,East,Credit Card,5,336.0,0.0
+TXN-100216,19/01/2024,CUST-0270,beauty & personal care ,Moisturizer,central ,Debit Card,1,29.71,15.0
+TXN-101321,23/08/2024,CUST-0437, HOME & KITCHEN ,Desk Lamp,South,Debit Card,1,71.79,15.0
+TXN-100028,2025-01-06,CUST-0070, ELECTRONICS ,Smartwatch,west ,Credit Card,1,308.58,10.0
+TXN-100059,08/11/2025,CUST-0127,electronics,Bluetooth Speaker,South  ,Cash on Delivery,1,96.06,0.0
+TXN-101025,28/11/2024,CUST-0370,Beauty & Personal Care,Moisturizer, SOUTH ,Credit Card,3,62.7,
+TXN-100786,11/04/2025,CUST-0246,Clothing,Jeans,Central,Debit Card,4,73.34,15.0
+TXN-100639,2024-12-03,CUST-0019,Beauty & Personal Care,Serum,North,Credit Card,4,46.23,15.0
+TXN-100830,18/07/2024,CUST-0042,Clothing,Dress,South  ,Net Banking,1,107.93,0.0
+TXN-100827,2024-11-13,CUST-0182,Home & Kitchen,Coffee Maker,West,Credit Card,1,238.59,0.0
+TXN-100625,unknown,CUST-0444, BOOKS & STATIONERY ,Technical Guide,West,Credit Card,-5,75.63,0.0
+TXN-100850,2024-10-31,CUST-0133,Books & Stationery,Hardcover Novel,North,UPI,2,20.85,25.0
+TXN-100257,26/05/2025,,Sports & Outdoors,Camping Tent,north,Credit Card,1,187.36,10.0
+TXN-100026,14/12/2024,CUST-0267,Electronics,Tablet,North,Debit Card,10,619.49,0.0
+TXN-100337,31/08/2024,CUST-0355, ELECTRONICS ,Bluetooth Speaker,east ,Debit Card,4,68.53,5.0
+TXN-100573,17/04/2025,CUST-0379,home & kitchen ,Coffee Maker,South,UPI,2,213.22,10.0
+TXN-100048,22/01/2025,CUST-0052,CLOTHING,Jacket,west ,Credit Card,8,73.37,0.0
+TXN-100107,25/07/2025,CUST-0328,Clothing,Jacket,SOUTH,UPI,3,141.47,10.0
+TXN-100350,2024-12-08,CUST-0194,Electronics,Bluetooth Speaker,South,Cash on Delivery,8,165.22,25.0
+TXN-100056,2024-12-06,CUST-0155,Sports & Outdoors,Water Bottle,South,UPI,2,,15.0
+TXN-100809,29/05/2025,CUST-0043,HOME & KITCHEN,Blender,South,UPI,3,169.64,0.0
+TXN-100214,2024-01-14,CUST-0435, SPORTS & OUTDOORS ,Yoga Mat,South,Debit Card,3,66.98,0.0
+TXN-100121,2024-05-24,CUST-0405,home & kitchen,Blender,West,Digital Wallet,1,36.81,0.0
+TXN-100870,2025-02-27,CUST-0179,Electronics,Smartwatch,South,Digital Wallet,2,398.41,0.0
+TXN-100856,2024-03-19,,Home & Kitchen,Blender,South,Debit Card,2,38374.4,0.0
+TXN-100073,2024-08-21,CUST-0272,Sports & Outdoors,Water Bottle,North,Credit Card,1,16.92,
+TXN-101381,2025-12-24,CUST-0039,Clothing,Jeans,central ,UPI,2,94.95,5.0
+TXN-100721,2025-09-14,CUST-0103,Home & Kitchen,Desk Lamp,West,Credit Card,5,48.96,10.0
+TXN-100046,16/05/2024,CUST-0449,Sports & Outdoors,Running Shoes, NORTH ,Credit Card,3,130.37,15.0
+TXN-101264,09/10/2025,CUST-0409,Books & Stationery,Technical Guide,North,Credit Card,4,30.7,10.0
+TXN-100524,2025-09-13,CUST-0433,Home & Kitchen  ,Coffee Maker,North,Credit Card,2,202.26,0.0
+TXN-100869,16/11/2024,CUST-0027,Electronics,Smartwatch,East,Debit Card,5,,5.0
+TXN-101108,2025-03-03,CUST-0071,Clothing,Jacket,Central,Credit Card,10,252.8,10.0
+TXN-101275,18/10/2024,CUST-0237,Electronics,Tablet,North,UPI,2,680.76,15.0
+TXN-100803,2024-04-20,CUST-0113,Sports & Outdoors,Running Shoes,South,Cash on Delivery,2,97.03,10.0
+TXN-100534,2024-12-16,CUST-0147,Beauty & Personal Care,Moisturizer, WEST ,UPI,4,74.99,25.0
+TXN-101138,2025-09-07,,Clothing,Jacket,East,Net Banking,5,91.9,15.0
+TXN-100604,19/08/2024,CUST-0122,BEAUTY & PERSONAL CARE,Moisturizer, NORTH ,Debit Card,3,31.54,0.0
+TXN-100466,27/08/2024,CUST-0126,Beauty & Personal Care,Hair Dryer,EAST,Credit Card,1,71.11,5.0
+TXN-101203,2024-03-13,CUST-0019,Sports & Outdoors,Water Bottle, NORTH ,UPI,3,15.13,
+TXN-101278,2024-11-19,CUST-0179,Electronics,Bluetooth Speaker,West,Cash on Delivery,1,107.24,10.0
+TXN-100776,2025-02-05,CUST-0390,Sports & Outdoors,Camping Tent,West,Net Banking,3,362.84,0.0
+TXN-100989,2025-07-19,CUST-0146,Clothing,Jacket,East,Credit Card,5,182.06,5.0
+TXN-100061,2025-02-27,CUST-0018,Beauty & Personal Care,Serum,North,Credit Card,1200,91.97,30.0
+TXN-100886,26/01/2024,CUST-0072,Clothing,T-Shirt,Central,UPI,1,35.32,20.0
+TXN-100093,unknown,CUST-0450,clothing ,T-Shirt,EAST,UPI,2,21.0,15.0
+TXN-100667,2025-10-02,CUST-0303,sports & outdoors,Camping Tent,Central,Credit Card,2,315.03,
+TXN-100706,13/09/2025,,Home & Kitchen,Desk Lamp,central,Credit Card,4,63.53,
+TXN-100195,14/01/2024,CUST-0328,Electronics,Headphones,East,Cash on Delivery,5,104.21,0.0
+TXN-100281,27/01/2024,CUST-0113,Electronics,Laptop,West,UPI,1,1748.97,15.0
+TXN-100696,27/02/2024,CUST-0051,HOME & KITCHEN,Air Purifier,Central,Debit Card,4,268.61,20.0
+TXN-100360,2024-04-29,CUST-0028,Home & Kitchen,Desk Lamp,east ,Credit Card,1,89.22,0.0
+TXN-100520,25/01/2025,CUST-0237,sports & outdoors ,Camping Tent,South  ,Debit Card,2,,10.0
+TXN-100813,2025-09-15,CUST-0356, BOOKS & STATIONERY ,Hardcover Novel,North,Credit Card,-1,19.79,25.0
+TXN-100768,2024-12-07,CUST-0247,electronics,Headphones,North,UPI,1,177.62,15.0
+TXN-100183,2025-10-24,CUST-0199,home & kitchen,Air Purifier,North,Credit Card,2,103.87,30.0
+TXN-100499,2024-11-05,CUST-0212,Clothing,Sneakers,West,Debit Card,2,100.91,20.0
+TXN-100111,13/11/2025,CUST-0021,Clothing,Sneakers,Central,Credit Card,1,152.06,5.0
+TXN-100043,2024-07-24,,Beauty & Personal Care,Hair Dryer,East,Digital Wallet,1,95.14,10.0
+TXN-101007,11/04/2025,CUST-0271,books & stationery ,Notebook Set,South,Debit Card,3,31.99,0.0
+TXN-100205,2024-08-24,CUST-0094,Electronics,Smartwatch,East,Digital Wallet,2,304.35,0.0
+TXN-100821,2025-02-03,CUST-0032,Electronics,Bluetooth Speaker,East,Credit Card,1,174.4,10.0
+TXN-100053,2025-09-08,CUST-0292, SPORTS & OUTDOORS ,Running Shoes,North,UPI,2,128.71,0.0
+TXN-100546,2025-03-27,CUST-0351,Clothing  ,Sneakers,West,UPI,1,50.23,0.0
+TXN-101132,12/05/2024,CUST-0046,HOME & KITCHEN,Air Purifier,East,Debit Card,2,233.37,0.0
+TXN-101158,2024-11-14,CUST-0138,Electronics,Tablet,North,Digital Wallet,4,701.31,10.0
+TXN-100899,30/07/2025,CUST-0261,Electronics,Laptop,central ,Credit Card,3,1360.11,10.0
+TXN-100911,TBD,CUST-0168, BEAUTY & PERSONAL CARE ,Hair Dryer,North,Credit Card,6,112.56,10.0
+TXN-100184,06/02/2025,CUST-0165,clothing ,Jeans,South,Net Banking,1,55.26,20.0
+TXN-100138,24/01/2025,CUST-0040,Home & Kitchen,Desk Lamp,EAST,Debit Card,3,18.33,5.0
+TXN-101150,2025-08-18,CUST-0408,Sports & Outdoors,Yoga Mat,South,Credit Card,8,,0.0
+TXN-100081,2025-01-05,CUST-0145,Beauty & Personal Care,Moisturizer,East,Credit Card,6,21.76,15.0
+TXN-101213,2025-10-09,CUST-0352,Home & Kitchen,Blender,east ,Debit Card,1,101.49,5.0
+TXN-100106,2025-03-25,CUST-0116,Beauty & Personal Care,Moisturizer,South,Credit Card,6,43.11,10.0
+TXN-100542,14/01/2024,CUST-0294,Home & Kitchen,Blender,West,Digital Wallet,1,,0.0
+TXN-101314,invalid_date,CUST-0058, ELECTRONICS ,Laptop,west ,UPI,4,837.1,15.0
+TXN-100481,2024-03-09,CUST-0192,Clothing,Jeans,West,Cash on Delivery,6,,0.0
+TXN-100166,2024-07-08,CUST-0111,Clothing  ,Jeans,East,Debit Card,3,,5.0
+TXN-100249,2024-12-26,CUST-0194,Clothing  ,Sneakers,West,UPI,2,65.73,5.0
+TXN-100308,2024-12-10,CUST-0126,Home & Kitchen,Desk Lamp,east,Credit Card,-3,51.87,25.0
+TXN-100447,2025-10-19,CUST-0344,Books & Stationery,Hardcover Novel,north ,Digital Wallet,3,23.4,5.0
+TXN-100747,25/09/2024,CUST-0393,Clothing,Jeans,North,Net Banking,4,87.71,5.0
+TXN-100335,2024-11-18,CUST-0281,Electronics,Laptop,North,UPI,2,1670.27,15.0
+TXN-100098,30/07/2024,CUST-0201,Electronics,Smartwatch,Central,Digital Wallet,1,424.1,20.0
+TXN-100760,12/12/2025,CUST-0169,Home & Kitchen,Coffee Maker,West,Credit Card,10,95.26,5.0
+TXN-100738,30/08/2024,CUST-0236,Clothing,Jeans,North,Credit Card,2,47.4,0.0
+TXN-100837,2025-07-02,CUST-0146,Beauty & Personal Care,Moisturizer,North,Credit Card,5,63.15,15.0
+TXN-100943,2025-12-17,CUST-0301,Electronics,Tablet,South,UPI,2,885.57,5.0
+TXN-100103,15/12/2025,CUST-0064,Clothing,Dress,North,Credit Card,1,158.72,0.0
+TXN-100435,2024-12-27,CUST-0013,Electronics,Tablet,East,Cash on Delivery,1,528.05,10.0
+TXN-100075,2024-12-29,CUST-0035,Electronics,Smartwatch,West,Credit Card,-5,406.65,
+TXN-101341,2025-06-04,CUST-0447,Electronics,Smartwatch,South,Cash on Delivery,1,206.64,
+TXN-101125,05/07/2025,CUST-0011,Clothing,Jeans,South,Debit Card,1,68.17,5.0
+TXN-101360,07/06/2024,CUST-0336,electronics ,Bluetooth Speaker,South,Digital Wallet,1,186.11,0.0
+TXN-100303,2025-07-21,CUST-0168,Home & Kitchen,Coffee Maker,West,Credit Card,1,166.0,0.0
+TXN-101263,2024-03-31,CUST-0185,Clothing,Dress,North,Debit Card,2,147.8,5.0
+TXN-101224,2024-11-06,,Beauty & Personal Care,Perfume,Central,UPI,8,120.65,0.0
+TXN-100734,13/11/2024,CUST-0299,Clothing,Jacket,North,UPI,8,152.52,0.0
+TXN-100389,2024-09-15,CUST-0265,Electronics  ,Tablet,North,Digital Wallet,3,203.43,10.0
+TXN-100236,03/10/2025,CUST-0368,Sports & Outdoors,Yoga Mat,North,UPI,2,19.95,15.0
+TXN-101246,11/08/2025,CUST-0311,Clothing,Jacket,WEST,Cash on Delivery,6,124.77,10.0
+TXN-100268,16/12/2025,CUST-0396, ELECTRONICS ,Headphones,South,UPI,8,124.22,30.0
+TXN-100306,13/06/2024,CUST-0258,home & kitchen ,Desk Lamp,Central,Credit Card,1,58.7,0.0
+TXN-100118,27/12/2025,CUST-0326,Beauty & Personal Care,Hair Dryer,Central,Debit Card,3,71.53,10.0
+TXN-101212,2025-08-27,CUST-0330,Sports & Outdoors,Water Bottle,West,Debit Card,2,16.82,30.0
+TXN-100674,05/07/2025,CUST-0013, BEAUTY & PERSONAL CARE ,Moisturizer,Central,Credit Card,2,21.55,5.0
+TXN-100250,2025-10-14,CUST-0387,Clothing,Jeans,South,Debit Card,6,55.94,5.0
+TXN-101094,10/11/2024,CUST-0292,Clothing,Dress,North,Debit Card,1,172.98,20.0
+TXN-101080,unknown,CUST-0054,Clothing,Dress, SOUTH ,Debit Card,5,96.7,5.0
+TXN-100072,2025-01-09,,Clothing,Jeans,West,Debit Card,5,,15.0
+TXN-100095,17/11/2025,CUST-0105,Clothing,T-Shirt,South,UPI,5,22.0,5.0
+TXN-100848,2024-03-31,,beauty & personal care,Perfume,North,Cash on Delivery,2,163.78,10.0
+TXN-100034,2025-09-16,CUST-0245,Clothing,Dress,West,Debit Card,4,155.62,0.0
+TXN-101101,06/02/2025,CUST-0367,Electronics,Smartwatch,south,UPI,4,243.5,0.0
+TXN-100449,28/08/2024,CUST-0261,electronics,Bluetooth Speaker, WEST ,Credit Card,3,64.45,0.0
+TXN-100446,2025-04-22,CUST-0395,Beauty & Personal Care,Serum,North,Credit Card,4,41.21,5.0
+TXN-100772,2024-07-28,CUST-0231,Home & Kitchen,Blender,North,UPI,8,,25.0
+TXN-100717,2024-02-23,CUST-0396,HOME & KITCHEN,Coffee Maker,North,UPI,1,113.59,10.0
+TXN-100887,2025-09-18,,clothing ,T-Shirt,West,UPI,3,15.07,0.0
+TXN-101245,24/02/2024,CUST-0045,Clothing,T-Shirt,South,Net Banking,1,29.6,15.0
+TXN-100901,2025-06-08,CUST-0282,Home & Kitchen,Cookware Set,North,Net Banking,1,,5.0
+TXN-101036,2025-03-27,CUST-0061,Beauty & Personal Care,Serum,east,Net Banking,1,63.6,
+TXN-100078,02/08/2025,CUST-0084,Beauty & Personal Care,Hair Dryer,West,Net Banking,5,73.29,5.0
+TXN-100085,2024-04-03,CUST-0008,ELECTRONICS,Smartwatch,East,Credit Card,5,356.76,20.0
+TXN-100835,20/05/2024,CUST-0369,Beauty & Personal Care,Hair Dryer,East,UPI,6,78.2,0.0
+TXN-100083,2024-12-10,CUST-0354,Sports & Outdoors,Water Bottle,West  ,Net Banking,3,12.45,10.0
+TXN-100458,2024-02-02,CUST-0339,Clothing,Dress,WEST,Debit Card,2,45.85,0.0
+TXN-100919,19/07/2025,,Clothing,Sneakers,South,Credit Card,2,,5.0
+TXN-100677,2025-13-45,CUST-0004,books & stationery ,Hardcover Novel,East,UPI,1,31.42,5.0
+TXN-100985,2025-06-29,CUST-0366, ELECTRONICS ,Laptop,west ,Net Banking,1,1720.85,15.0
+TXN-101240,2025-07-20,CUST-0214,Electronics,Bluetooth Speaker,West,Digital Wallet,3,56.63,20.0
+TXN-100437,2024-07-27,CUST-0363,Electronics,Laptop,South,Debit Card,6,1705.64,10.0
+TXN-100771,07/02/2025,, CLOTHING ,Jeans,West,Net Banking,1,38.51,0.0
+TXN-100645,2024-06-20,CUST-0287,Home & Kitchen,Desk Lamp,South,Net Banking,1,64.36,0.0
+TXN-101120,2025-05-15,,Sports & Outdoors,Running Shoes,CENTRAL,Cash on Delivery,2,197.46,10.0
+TXN-100906,2025-07-09,CUST-0063,Beauty & Personal Care,Perfume,West,Credit Card,8,161.96,0.0
+TXN-101194,2024-05-10,, BOOKS & STATIONERY ,Hardcover Novel,Central,Credit Card,1,32.28,15.0
+TXN-100405,2025-08-08,CUST-0274,Books & Stationery,Notebook Set, SOUTH ,Debit Card,1,8.77,15.0
+TXN-101304,2025-03-12,CUST-0276,Clothing,Jacket,East,Credit Card,5,126.06,
+TXN-100934,2024-10-19,CUST-0191,beauty & personal care,Moisturizer,East,Credit Card,-4,,
+TXN-100393,2025-02-01,CUST-0255,home & kitchen ,Coffee Maker,south ,Credit Card,4,141.61,20.0
+TXN-100105,03/04/2024,CUST-0191,Beauty & Personal Care,Serum,West,Credit Card,1,19.22,30.0
+TXN-100610,02/01/2025,CUST-0281,Clothing,Jacket,Central,Debit Card,3,112.55,15.0
+TXN-100167,2025-07-26,,Sports & Outdoors,Running Shoes,East,Credit Card,3,49789.42,15.0
+TXN-100689,15/11/2024,CUST-0302,Beauty & Personal Care,Moisturizer,North,Debit Card,1,,20.0
+TXN-100949,2024-07-07,CUST-0060,Sports & Outdoors,Camping Tent,North,Credit Card,1,362.72,0.0
+TXN-100932,2025-05-03,CUST-0441, CLOTHING ,Jeans,East,UPI,1,97.14,15.0
+TXN-100063,2025-06-16,CUST-0423,Home & Kitchen,Cookware Set,East,Credit Card,4,,0.0
+TXN-100282,26/07/2024,CUST-0189,electronics,Laptop,East,Net Banking,1,1058.28,20.0
+TXN-100779,15/04/2025,CUST-0249,Beauty & Personal Care,Serum,East,Debit Card,3,27.42,10.0
+TXN-101394,2024-06-06,,Electronics,Smartwatch, NORTH ,Digital Wallet,3,233.19,15.0
+TXN-100239,N/A,, ELECTRONICS ,Headphones,West,Credit Card,2,,15.0
+TXN-100224,01/04/2024,CUST-0370, BOOKS & STATIONERY ,Technical Guide,South,UPI,2,64.23,10.0
+TXN-100146,30/12/2025,CUST-0398,Clothing,Jeans,West,Debit Card,2,51.62,20.0
+TXN-101399,21/09/2024,CUST-0371,Home & Kitchen,Cookware Set,North,Debit Card,1,259.19,10.0
+TXN-100374,25/01/2025,CUST-0342,clothing,Jacket,North,Digital Wallet,2,122.44,0.0
+TXN-101229,18/07/2024,CUST-0078,Books & Stationery,Notebook Set,Central,Debit Card,1,19.74,0.0
+TXN-100119,2025-10-21,CUST-0180,Clothing,Dress,SOUTH,Debit Card,1,84.44,0.0
+TXN-101167,10/10/2024,CUST-0266,sports & outdoors,Running Shoes,North,Debit Card,3,207.25,0.0
+TXN-100251,2024-06-24,CUST-0344,Beauty & Personal Care,Serum,North,UPI,3,43.43,10.0
+TXN-100491,2024-03-22,CUST-0296,Beauty & Personal Care,Moisturizer,North,Digital Wallet,8,19.75,10.0
+TXN-101023,2024-01-13,CUST-0296,books & stationery,Technical Guide,West,Net Banking,3,44.17,20.0
+TXN-100010,2024-02-19,,Clothing,Jacket,Central,UPI,8,132.32,0.0
+TXN-100450,2025-01-20,CUST-0091,Home & Kitchen,Air Purifier,Central,Credit Card,1,240.33,5.0
+TXN-100883,24/11/2024,CUST-0191,Books & Stationery,Hardcover Novel,east ,Credit Card,1,20.53,0.0
+TXN-100709,2025-05-08,CUST-0368,Clothing,T-Shirt,West,Credit Card,1,29.15,5.0
+TXN-100256,2024-08-17,CUST-0140,Beauty & Personal Care,Perfume,East,Debit Card,2,139.89,
+TXN-100594,N/A,CUST-0283,Home & Kitchen,Coffee Maker,East,UPI,3,229.52,
+TXN-100390,08/03/2025,CUST-0214,Sports & Outdoors,Running Shoes,East,UPI,1,128.67,15.0
+TXN-101088,2024-11-22,CUST-0410,Beauty & Personal Care,Hair Dryer,West  ,UPI,10,,10.0
+TXN-101201,2025-13-45,CUST-0276,Home & Kitchen,Air Purifier,North,UPI,2,246.81,15.0
+TXN-100558,2025-07-06,CUST-0081, HOME & KITCHEN ,Blender,CENTRAL,Net Banking,1,,0.0
+TXN-101288,2025-03-03,CUST-0242,Clothing,Jacket,East,Debit Card,5,224.35,0.0
+TXN-100840,2024-12-04,CUST-0081,home & kitchen,Coffee Maker,West,UPI,4,130.79,0.0
+TXN-100461,17/06/2025,CUST-0168,Home & Kitchen,Air Purifier,South,Digital Wallet,1,107.03,0.0
+TXN-100724,29/12/2024,CUST-0445,Books & Stationery,Technical Guide,South,Credit Card,1,57.76,0.0
+TXN-101382,2024-10-11,CUST-0084, ELECTRONICS ,Laptop,West  ,UPI,2,1581.74,0.0
+TXN-100145,2024-05-16,CUST-0335,Home & Kitchen,Coffee Maker,west,Credit Card,2,73.71,5.0
+TXN-100502,01/12/2024,CUST-0222,Sports & Outdoors,Running Shoes,South,UPI,1,115.87,10.0
+TXN-101099,17/07/2025,CUST-0044,Sports & Outdoors,Yoga Mat,North,Net Banking,1,26.86,5.0
+TXN-100740,2024-10-17,CUST-0417,Clothing,Jeans,east ,Debit Card,3,53.29,
+TXN-101385,2025-06-16,CUST-0153,BOOKS & STATIONERY,Hardcover Novel,North,UPI,-3,31.91,0.0
+TXN-100732,2025-12-15,,electronics,Headphones,North,Digital Wallet,1,235.84,
+TXN-100540,2025-07-17,CUST-0254,Sports & Outdoors,Water Bottle,East,UPI,2,21.02,0.0
+TXN-100178,2025-09-16,CUST-0401,books & stationery ,Technical Guide,south ,Digital Wallet,4,69.52,5.0
+TXN-101247,2024-08-21,CUST-0354,Home & Kitchen,Desk Lamp,West,Credit Card,6,69.18,0.0
+TXN-100698,23/12/2024,CUST-0054,Home & Kitchen,Air Purifier,West,Net Banking,6,67570.88,10.0
+TXN-100941,2024-12-15,CUST-0110,Clothing  ,Sneakers,South  ,Net Banking,2,,5.0
+TXN-101050,06/11/2025,CUST-0323, CLOTHING ,T-Shirt,North,UPI,1,14.19,
+TXN-100923,17/06/2025,CUST-0196,HOME & KITCHEN,Blender,West,Debit Card,1,156.68,20.0
+TXN-100899,30/07/2025,CUST-0261,Electronics,Laptop,central ,Credit Card,3,1360.11,10.0
+TXN-100549,2024-01-06,CUST-0007, BEAUTY & PERSONAL CARE ,Perfume, WEST ,Credit Card,2,52008.0,0.0
+TXN-100008,2025-07-19,CUST-0377,Sports & Outdoors,Water Bottle,East,Credit Card,2,26.9,
+TXN-100863,2025-08-23,,sports & outdoors ,Camping Tent,East  ,Debit Card,4,324.15,20.0
+TXN-100668,17/08/2025,,books & stationery ,Technical Guide,CENTRAL,Net Banking,2,83.55,0.0
+TXN-101161,10/05/2024,CUST-0304,Electronics,Smartwatch,South,Credit Card,2,301.46,0.0
+TXN-100358,01/10/2025,CUST-0308,Sports & Outdoors,Water Bottle,East,Debit Card,1,,30.0
+TXN-100784,2025-11-17,CUST-0234,Home & Kitchen,Coffee Maker,West,Debit Card,1,126.28,0.0
+TXN-100736,2024-05-12,CUST-0233,BEAUTY & PERSONAL CARE,Perfume,East,Credit Card,1,54.03,5.0
+TXN-100330,2024-09-19,CUST-0172,Clothing,Dress,East,Credit Card,3,130.98,15.0
+TXN-101056,2025-12-24,CUST-0247,Beauty & Personal Care  ,Serum,north ,Net Banking,2,60.27,10.0
+TXN-101149,2024-12-11,CUST-0231,HOME & KITCHEN,Cookware Set,north ,UPI,4,77.24,20.0
+TXN-101118,10/04/2024,CUST-0140,Sports & Outdoors,Water Bottle,North  ,Credit Card,1,,30.0
+TXN-100259,2025-04-03,CUST-0343,Electronics,Smartwatch,West,Credit Card,6,285.09,5.0
+TXN-101176,31/12/2024,CUST-0347,Beauty & Personal Care,Hair Dryer,North,UPI,2,157.92,0.0
+TXN-100373,2025-11-29,CUST-0083,Clothing,Jacket,North,UPI,3,161.97,10.0
+TXN-101104,2025-12-30,CUST-0293,Sports & Outdoors,Water Bottle,East,Credit Card,3,25.61,5.0
+TXN-100926,2025-06-15,CUST-0211, CLOTHING ,Sneakers,NORTH,Credit Card,2,136.73,15.0
+TXN-100143,01/07/2024,CUST-0256,books & stationery,Technical Guide,North,Cash on Delivery,3,50.53,15.0
+TXN-100526,2025-12-29,CUST-0058,Clothing,T-Shirt,North,UPI,1,20.53,0.0
+TXN-101139,11/02/2025,CUST-0069,Electronics,Bluetooth Speaker, EAST ,Debit Card,2,81.42,10.0
+TXN-101008,N/A,,clothing,Sneakers,South,Net Banking,4,46.01,0.0
+TXN-101122,24/12/2024,CUST-0416,Electronics,Tablet,North,Debit Card,10,787.7,0.0
+TXN-101159,2024-10-23,CUST-0142,clothing,T-Shirt,North,Credit Card,1,40.33,5.0
+TXN-100441,05/04/2024,CUST-0051,sports & outdoors,Camping Tent,SOUTH,Debit Card,1,237.92,15.0
+TXN-100532,18/09/2024,, BEAUTY & PERSONAL CARE ,Hair Dryer,South  ,Debit Card,2,84.76,30.0
+TXN-101202,2025-03-09,CUST-0069,Home & Kitchen,Blender,South  ,Cash on Delivery,2,148.18,15.0
+TXN-100227,2024-03-02,CUST-0119,Electronics,Headphones,North,Cash on Delivery,2,169.1,10.0
+TXN-101037,15/10/2024,CUST-0303,Clothing,T-Shirt,East,Net Banking,1,29.92,20.0
+TXN-100229,2025-01-27,CUST-0228,Home & Kitchen,Coffee Maker,North,Digital Wallet,1,201.41,15.0
+TXN-101280,2025-04-09,CUST-0288,Home & Kitchen,Desk Lamp,North,Cash on Delivery,2,35.17,20.0
+TXN-100573,17/04/2025,CUST-0379,home & kitchen ,Coffee Maker,South,UPI,2,213.22,10.0
+TXN-100213,08/07/2024,CUST-0340,Electronics,Bluetooth Speaker,East,Credit Card,3,105.32,0.0
+TXN-100080,2025-07-07,CUST-0439,Sports & Outdoors  ,Running Shoes,South,Credit Card,4,97.38,20.0
+TXN-100149,2025-06-15,CUST-0108,Clothing,Jacket,central,Credit Card,1,198.08,0.0
+TXN-100815,2024-02-18,CUST-0106,Electronics,Laptop,South,UPI,2,1648.48,15.0
+TXN-100904,04/02/2024,CUST-0025,Home & Kitchen,Blender,west ,Credit Card,3,171.61,0.0
+TXN-100959,2024-02-23,CUST-0136,Home & Kitchen,Cookware Set,North,Credit Card,2,283.74,20.0
+TXN-100672,27/04/2025,CUST-0212,home & kitchen ,Coffee Maker,North  ,Digital Wallet,-2,143.17,0.0
+TXN-101156,10/03/2025,CUST-0252,Electronics,Headphones,WEST,Credit Card,2,39.32,0.0
+TXN-100556,2024-05-17,CUST-0141,Electronics  ,Headphones,Central,Credit Card,5,82.27,20.0
+TXN-100908,2025-06-22,,Electronics,Tablet,West,Cash on Delivery,1,749.63,0.0
+TXN-100134,21/11/2024,CUST-0148,Clothing  ,Jacket,North,Digital Wallet,2,110.61,
+TXN-101109,17/10/2024,CUST-0420,Books & Stationery  ,Hardcover Novel,EAST,Net Banking,1,31.37,10.0
+TXN-100824,2024-01-01,CUST-0155,Beauty & Personal Care,Serum,Central,Debit Card,1,85.88,10.0
+TXN-100409,2025-06-29,CUST-0046,Electronics,Laptop,south,UPI,2,785.2,10.0
+TXN-100369,03/04/2025,CUST-0397,Clothing,Sneakers,East,UPI,3,65.73,10.0
+TXN-100508,2024-06-25,,Sports & Outdoors  ,Camping Tent,North,Credit Card,1,174.93,5.0
+TXN-101182,2025-06-06,CUST-0121,Electronics,Tablet,North  ,UPI,1,,10.0
+TXN-100505,2025-09-27,CUST-0279,HOME & KITCHEN,Desk Lamp,North,Debit Card,2,50.8,15.0
+TXN-100903,unknown,CUST-0410,Electronics,Laptop,West,Credit Card,5,547.81,20.0
+TXN-100348,2024-07-18,CUST-0012,clothing,Jacket,East,Debit Card,1,182.08,0.0
+TXN-100387,24/06/2024,CUST-0365,Beauty & Personal Care,Hair Dryer,South,Credit Card,1,36.93,0.0
+TXN-100001,28/06/2025,CUST-0447,beauty & personal care,Hair Dryer,Central,UPI,2,156.75,20.0
+TXN-100361,2024-12-26,CUST-0037,Books & Stationery,Art Supplies,West,Credit Card,3,16.89,25.0
+TXN-100895,2024-10-25,CUST-0446,beauty & personal care ,Moisturizer,South,Net Banking,3,65.08,
+TXN-100829,2024-09-12,CUST-0360,Sports & Outdoors  ,Yoga Mat,South,Credit Card,1,55.95,0.0
+TXN-100055,invalid_date,,Beauty & Personal Care,Serum,North,Credit Card,2,67.91,10.0
+TXN-100476,26/04/2025,CUST-0040,Clothing,T-Shirt,South,Credit Card,10,18.37,10.0
+TXN-101281,2024-09-12,CUST-0015,Clothing  ,T-Shirt,EAST,Debit Card,4,21.07,10.0
+TXN-100058,2025-11-29,CUST-0234,Home & Kitchen,Cookware Set,North,Debit Card,4,309.03,5.0
+TXN-100638,2025-06-14,CUST-0274,Beauty & Personal Care,Hair Dryer,East,Credit Card,2,60.55,0.0
+TXN-101331,2024-05-26,,Beauty & Personal Care,Serum,east,Debit Card,1,57.72,0.0
+TXN-101054,2024-10-30,CUST-0302,Electronics  ,Headphones,North,Credit Card,4,202.94,10.0
+TXN-101371,2024-02-17,CUST-0344,Electronics,Headphones,West,UPI,4,164.44,25.0
+TXN-100173,20/11/2024,CUST-0180, CLOTHING ,Jacket,South,Cash on Delivery,4,233.48,0.0
+TXN-100451,2024-06-21,CUST-0387,electronics ,Smartwatch,East,Digital Wallet,500,211.43,20.0
+TXN-100126,24/02/2024,CUST-0218,Home & Kitchen,Coffee Maker,east ,Cash on Delivery,1,201.46,10.0
+TXN-101180,07/02/2025,CUST-0346,Electronics,Smartwatch,West,Debit Card,1,267.68,10.0
+TXN-100531,12/01/2024,CUST-0007,Beauty & Personal Care,Moisturizer,West,Credit Card,2,57.8,0.0
+TXN-100858,2025-02-23,CUST-0322,Sports & Outdoors,Water Bottle,Central,Credit Card,3,38.69,0.0
+TXN-100714,TBD,CUST-0412, BOOKS & STATIONERY ,Notebook Set,West,UPI,3,20.12,0.0
+TXN-100091,03/10/2025,CUST-0081,Electronics,Smartwatch,West,Credit Card,2,169.14,0.0
+TXN-100275,2025-07-24,CUST-0215,Beauty & Personal Care,Serum,North  ,UPI,1,58.71,0.0
+TXN-100182,2025-08-25,CUST-0313,sports & outdoors ,Camping Tent,North,UPI,8,337.29,0.0
+TXN-100876,05/09/2024,CUST-0313,Sports & Outdoors,Water Bottle,North,Debit Card,8,24.36,20.0
+TXN-101031,2024-06-13,CUST-0403,Home & Kitchen,Coffee Maker,South,UPI,3,67.19,0.0
+TXN-100787,2025-11-04,CUST-0175,Sports & Outdoors,Yoga Mat,North,UPI,1,57.22,0.0
+TXN-100415,2024-10-07,CUST-0202,Electronics  ,Bluetooth Speaker,East,UPI,2,95.52,10.0
+TXN-100252,20/05/2025,CUST-0134, SPORTS & OUTDOORS ,Water Bottle,South,Debit Card,1,34.01,15.0
+TXN-100070,2025-05-16,CUST-0232,clothing ,Sneakers,central ,Cash on Delivery,1,,15.0
+TXN-100804,2024-11-22,CUST-0242,Home & Kitchen,Air Purifier,North,Debit Card,2,196.09,5.0
+TXN-100132,2024-10-21,CUST-0362,Books & Stationery,Notebook Set,CENTRAL,Cash on Delivery,3,14.35,30.0
+TXN-100301,01/12/2025,CUST-0353,Beauty & Personal Care,Hair Dryer,East  ,Credit Card,5,159.13,5.0
+TXN-100720,2025-10-07,CUST-0439,Books & Stationery,Technical Guide,East,Net Banking,3,62.69,0.0
+TXN-100327,2024-06-30,CUST-0273,Sports & Outdoors,Yoga Mat,west ,UPI,1,47.0,20.0
+TXN-101242,2024-05-27,CUST-0115,Clothing,Dress,South,Debit Card,2,136.25,10.0
+TXN-101114,21/08/2024,CUST-0124,Books & Stationery,Art Supplies,West,Credit Card,3,32.42,20.0
+TXN-100500,2025-12-10,CUST-0357,Home & Kitchen,Blender,East  ,UPI,1,34.45,0.0
+TXN-101378,2025-11-03,CUST-0052,Sports & Outdoors,Camping Tent,West,Debit Card,6,362.82,20.0
+TXN-100833,2025-05-20,CUST-0418,Clothing,Jacket,East,Credit Card,1,105.16,
+TXN-100365,06/06/2025,CUST-0109,Beauty & Personal Care,Moisturizer,North  ,Credit Card,2,18.77,10.0
+TXN-100496,22/06/2024,CUST-0307,Home & Kitchen,Coffee Maker,North,Net Banking,5,198.84,10.0
+TXN-101395,24/04/2025,CUST-0337,Sports & Outdoors,Water Bottle,West,Debit Card,3,10.02,0.0
+TXN-100339,2025-09-11,CUST-0107,Electronics,Headphones,North,Debit Card,2,159.87,10.0
+TXN-100422,2024-01-30,CUST-0439,ELECTRONICS,Smartwatch,East,UPI,1,313.97,15.0
+TXN-100165,unknown,CUST-0112,home & kitchen,Desk Lamp,North,Digital Wallet,10,83.19,0.0
+TXN-100029,21/01/2025,CUST-0104,electronics ,Bluetooth Speaker,North,Credit Card,8,210.28,0.0
+TXN-100517,13/07/2025,CUST-0189,Clothing,Dress,East,Credit Card,4,65.5,5.0
+TXN-100194,12/02/2024,CUST-0125,Sports & Outdoors,Water Bottle,West  ,Cash on Delivery,2,,10.0
+TXN-101328,2024-07-15,CUST-0032,Home & Kitchen  ,Air Purifier,East,Debit Card,8,279.43,20.0
+TXN-101362,29/03/2024,CUST-0338,Clothing,Sneakers,South,UPI,1,45.13,0.0
+TXN-100946,2024-09-07,CUST-0204,Clothing,Jacket,CENTRAL,Debit Card,3,222.5,0.0
+TXN-101361,2025-08-07,CUST-0413,Beauty & Personal Care,Moisturizer,South,Credit Card,6,48.11,15.0
+TXN-100170,03/01/2024,CUST-0102,Books & Stationery,Technical Guide,South,UPI,2,80.29,0.0
+TXN-100168,2025-08-22,CUST-0090,Sports & Outdoors,Yoga Mat,West,Cash on Delivery,1,50.16,15.0
+TXN-100653,2025-09-21,CUST-0228,Beauty & Personal Care,Perfume,North,Net Banking,1,50.42,5.0
+TXN-100174,2025-11-14,CUST-0148,Books & Stationery,Hardcover Novel,West,UPI,1,21.34,0.0
+TXN-100519,2025-07-13,CUST-0161,Electronics,Smartwatch,East,UPI,4,,
+TXN-101214,2024-02-23,CUST-0283,Clothing,Sneakers,SOUTH,Digital Wallet,1,,15.0
+TXN-101401,2025-01-21,,Clothing  ,Jacket,North,Debit Card,3,,0.0
+TXN-100913,2024-01-18,CUST-0269,books & stationery,Hardcover Novel,central ,Net Banking,3,,0.0
+TXN-100492,23/04/2025,CUST-0423,Beauty & Personal Care,Serum,SOUTH,Net Banking,1,94.56,5.0
+TXN-100954,2024-03-04,CUST-0161,Electronics,Smartwatch, SOUTH ,Credit Card,6,371.17,5.0
+TXN-100074,05/11/2024,CUST-0227,Electronics,Headphones,North,Net Banking,3,90.55,10.0
+TXN-101253,14/01/2025,CUST-0222,Electronics,Headphones,South,Debit Card,2,122.51,0.0
+TXN-100588,13/09/2025,CUST-0309,clothing ,Jeans,Central,Credit Card,4,95.2,5.0
+TXN-100751,29/06/2025,CUST-0194, CLOTHING ,Dress,Central,Credit Card,4,157.22,0.0
+TXN-100658,2024-01-18,CUST-0176,Clothing  ,Jacket,Central,Credit Card,1,111.52,0.0
+TXN-100843,06/02/2025,CUST-0145,Home & Kitchen,Cookware Set,West,Debit Card,10,230.87,0.0
+TXN-100235,28/11/2024,,Books & Stationery,Technical Guide, CENTRAL ,Net Banking,1,40.07,0.0
+TXN-100733,27/09/2025,CUST-0380,Electronics,Headphones,south,Debit Card,1,,0.0
+TXN-100215,29/11/2025,CUST-0233,Beauty & Personal Care,Serum,North,Credit Card,2,75.73,15.0
+TXN-100163,2025-10-04,,electronics ,Smartwatch,East,UPI,3,74985.22,10.0
+TXN-100133,31/05/2024,CUST-0028,Home & Kitchen,Coffee Maker,West,Cash on Delivery,2,123.67,0.0
+TXN-101312,2025-09-10,CUST-0327,Books & Stationery,Notebook Set,West,Credit Card,3,29.97,0.0
+TXN-100223,2024-01-14,CUST-0256,Beauty & Personal Care,Perfume,Central,Net Banking,5,142.95,0.0
+TXN-101228,2024-11-09,CUST-0320,Home & Kitchen,Cookware Set,East,Credit Card,3,222.61,
+TXN-100935,03/05/2024,CUST-0324,Beauty & Personal Care,Moisturizer,North,Credit Card,1,,5.0
+TXN-100186,2025-03-28,CUST-0072,Beauty & Personal Care,Hair Dryer,North,Cash on Delivery,1,103.66,0.0
+TXN-100042,05/09/2024,,Sports & Outdoors,Water Bottle,Central,Credit Card,5,13.76,30.0
+TXN-100693,2024-08-12,CUST-0380,Electronics,Tablet,South,Credit Card,1,,5.0
+TXN-100109,30/01/2024,CUST-0070,Electronics,Bluetooth Speaker,West,UPI,4,188.96,20.0
+TXN-100039,2025-03-16,CUST-0062,Electronics,Tablet,North,UPI,1,691.43,10.0
+TXN-100569,08/03/2025,CUST-0116,Clothing,Dress,west ,Cash on Delivery,5,53.92,0.0
+TXN-100995,2024-07-02,CUST-0188,Books & Stationery,Notebook Set,North,Debit Card,2,11.58,5.0
+TXN-101343,2025-04-07,CUST-0419,Home & Kitchen,Coffee Maker,South,Cash on Delivery,1,66.61,0.0
+TXN-100701,2025-05-12,CUST-0289,Clothing,Dress,South,Cash on Delivery,1,141.86,25.0
+TXN-100484,2024-07-22,CUST-0231,Clothing,Dress,South,Digital Wallet,1,119.77,30.0
+TXN-100469,2025-05-02,CUST-0107,Electronics,Bluetooth Speaker,WEST,Debit Card,2,146.49,
+TXN-100891,10/05/2025,CUST-0284,Clothing,Jacket,East,Digital Wallet,1,101.25,0.0
+TXN-100948,30/09/2024,CUST-0153,Sports & Outdoors,Camping Tent,south ,Debit Card,1,238.9,10.0
+TXN-100025,2024-04-08,CUST-0321,Beauty & Personal Care,Perfume,West  ,Net Banking,10,117.9,0.0
+TXN-101010,26/10/2025,CUST-0408,HOME & KITCHEN,Coffee Maker,south ,Cash on Delivery,4,47.3,10.0
+TXN-101193,2025-09-04,CUST-0247,SPORTS & OUTDOORS,Camping Tent,South,Credit Card,4,397.49,10.0
+TXN-100069,2025-11-09,CUST-0193,Electronics  ,Smartwatch,East,UPI,10,356.49,0.0
+TXN-100885,2025-12-26,CUST-0299,Electronics,Bluetooth Speaker,East,Debit Card,2,130.63,25.0
+TXN-101355,2025-01-09,CUST-0382,Sports & Outdoors,Water Bottle,North,Debit Card,2,11.42,15.0
+TXN-100367,14/06/2024,CUST-0367,beauty & personal care,Moisturizer,West,Cash on Delivery,2,51.5,10.0
+TXN-100506,2025-07-31,CUST-0036, SPORTS & OUTDOORS ,Water Bottle,South,Cash on Delivery,2,21.47,5.0
+TXN-100851,2025-08-01,CUST-0052,Electronics,Bluetooth Speaker,East,Credit Card,3,75.37,5.0
+TXN-101316,2025-05-23,CUST-0315,Beauty & Personal Care,Serum,West,Debit Card,1,60.88,10.0
+TXN-100384,2024-05-11,CUST-0329, HOME & KITCHEN ,Blender,North,UPI,2,168.85,0.0
+TXN-100735,2024-06-06,CUST-0218,Electronics,Bluetooth Speaker,West,Digital Wallet,3,52.7,0.0
+TXN-100718,15/04/2025,CUST-0209,Electronics,Tablet,South,Credit Card,5,729.38,0.0
+TXN-101336,2025-01-05,CUST-0249,Sports & Outdoors,Yoga Mat,East,UPI,3,17.99,30.0
+TXN-100455,06/05/2025,CUST-0341,Electronics,Headphones,North,Digital Wallet,2,153.69,0.0
+TXN-100265,2025-13-45,CUST-0401,BOOKS & STATIONERY,Art Supplies,North,UPI,1,49.07,
+TXN-100076,19/08/2025,,Clothing,Jacket,EAST,Credit Card,5,212.11,15.0
+TXN-100915,24/07/2024,CUST-0024,Books & Stationery,Technical Guide,West,Credit Card,1,,30.0
+TXN-100233,2025-12-26,CUST-0322,Books & Stationery,Hardcover Novel,West,Credit Card,3,36.13,0.0
+TXN-100445,18/03/2025,CUST-0388,Clothing,Dress,East,UPI,2,67.97,20.0
+TXN-100396,2024-04-10,CUST-0383, CLOTHING ,Jacket,East,UPI,2,190.16,
+TXN-100612,2024-03-06,,Beauty & Personal Care,Serum,west,UPI,3,33.26,0.0
+TXN-100177,15/01/2024,CUST-0007,Clothing,T-Shirt,West,Credit Card,4,42.97,15.0
+TXN-100019,2025-04-02,CUST-0283,Sports & Outdoors  ,Running Shoes,North,Credit Card,6,200.11,5.0
+TXN-101311,03/04/2024,CUST-0083,Clothing,Sneakers,East,Credit Card,1,46.37,25.0
+TXN-101222,2025-10-04,CUST-0010,Electronics,Tablet,West,Credit Card,2,839.37,
+TXN-100342,06/08/2025,CUST-0191,books & stationery,Notebook Set,East,Credit Card,2,19.45,
+TXN-101348,2025-10-04,CUST-0079,Clothing,Dress,South,UPI,8,123.64,5.0
+TXN-100880,2024-07-19,CUST-0156,Home & Kitchen,Coffee Maker,East,Credit Card,5,218.05,10.0
+TXN-100596,2025-05-13,CUST-0243,Clothing,Sneakers, NORTH ,Cash on Delivery,2,110.62,0.0
+TXN-100062,02/12/2025,CUST-0360,Home & Kitchen,Air Purifier,Central,UPI,4,165.87,15.0
+TXN-101261,2025-08-13,CUST-0025,Electronics,Headphones,Central  ,Debit Card,4,96.81,20.0
+TXN-100273,2024-10-09,CUST-0412,Electronics,Laptop,East,Digital Wallet,8,1286.62,30.0
+TXN-101209,2024-05-08,CUST-0233,Clothing,T-Shirt,South,Cash on Delivery,6,34.95,25.0
+TXN-100873,2025-04-13,CUST-0238,Books & Stationery,Notebook Set,East,Debit Card,2,21.36,0.0
+TXN-101121,2024-11-27,CUST-0397,Beauty & Personal Care,Perfume,West,Net Banking,2,,10.0
+TXN-101407,2024-07-15,CUST-0434,Books & Stationery,Technical Guide, NORTH ,Net Banking,1,57.69,15.0
+TXN-100279,07/06/2025,CUST-0177,Sports & Outdoors,Camping Tent, WEST ,UPI,3,394.16,0.0
+TXN-100037,14/12/2025,CUST-0202, ELECTRONICS ,Headphones,West  ,Digital Wallet,4,176.39,10.0
+TXN-100663,30/12/2025,CUST-0171,Electronics,Laptop,North,Cash on Delivery,1,1537.79,0.0
+TXN-101352,22/02/2025,CUST-0093,Sports & Outdoors,Camping Tent,South  ,UPI,4,196.37,30.0
+TXN-101090,2024-01-05,CUST-0082,Clothing,Sneakers,east ,Cash on Delivery,4,146.18,15.0
+TXN-100978,2025-01-05,CUST-0020,clothing ,T-Shirt,North,Credit Card,1,21.06,
+TXN-100739,10/01/2024,CUST-0378,Clothing,T-Shirt,central,UPI,1,30.1,10.0
+TXN-100192,2025-02-06,CUST-0280,clothing,Jacket,Central,Credit Card,6,219.05,25.0
+TXN-100920,2025-06-16,CUST-0168,Home & Kitchen,Cookware Set,South,UPI,1,,0.0
+TXN-100457,13/08/2024,CUST-0072,Books & Stationery,Hardcover Novel,East,UPI,1,22.22,25.0
+TXN-100676,2024-01-28,CUST-0305,CLOTHING,T-Shirt,south ,Cash on Delivery,4,,
+TXN-100761,2024-04-21,CUST-0228,Beauty & Personal Care,Hair Dryer,North  ,Debit Card,4,92.4,20.0
+TXN-101353,2024-09-05,CUST-0032,Clothing,Jacket,West,Credit Card,1,179.25,
+TXN-100729,2024-10-22,CUST-0190,Clothing,Sneakers,South,Credit Card,1,,10.0
+TXN-100413,2025-08-11,CUST-0096,Electronics,Tablet,West,Cash on Delivery,1,595.14,30.0
+TXN-100826,invalid_date,CUST-0293,Electronics,Bluetooth Speaker,Central,Net Banking,4,156.27,0.0
+TXN-100617,28/05/2025,CUST-0255,Beauty & Personal Care,Hair Dryer,North,Digital Wallet,2,118.12,10.0
+TXN-100115,2025-12-30,CUST-0282,Electronics,Headphones,South,UPI,4,115.37,10.0
+TXN-100418,2024-08-04,CUST-0261,Beauty & Personal Care  ,Moisturizer,West,Credit Card,2,71.49,10.0
+TXN-100476,26/04/2025,CUST-0040,Clothing,T-Shirt,South,Credit Card,10,18.37,10.0
+TXN-100970,N/A,CUST-0276,Electronics,Smartwatch,South,Debit Card,2,233.5,30.0
+TXN-100605,22/03/2025,CUST-0059,Books & Stationery,Notebook Set,West,Digital Wallet,1,26.34,10.0
+TXN-100589,2024-10-27,CUST-0361,Electronics  ,Laptop,SOUTH,Debit Card,1,865.3,5.0
+TXN-100090,2024-06-03,CUST-0139,Home & Kitchen,Blender,West,Credit Card,10,99.06,10.0
+TXN-100849,2025-04-29,CUST-0386,Electronics,Smartwatch,North,UPI,1,295.59,20.0
+TXN-101146,2024-02-03,CUST-0280,Clothing  ,Jacket,West,Digital Wallet,6,197.78,0.0
+TXN-100024,28/08/2025,CUST-0103,Sports & Outdoors,Yoga Mat,west,UPI,3,46.27,10.0
+TXN-100754,18/09/2025,CUST-0365,HOME & KITCHEN,Coffee Maker,Central,Credit Card,1,138.97,
+TXN-100499,2024-11-05,CUST-0212,Clothing,Sneakers,West,Debit Card,2,100.91,20.0
+TXN-100012,2024-05-05,CUST-0022,Books & Stationery,Notebook Set,West  ,Debit Card,2,9.86,
+TXN-100397,14/04/2024,CUST-0067,Sports & Outdoors,Yoga Mat,West,UPI,4,63.68,10.0
+TXN-100285,23/10/2024,CUST-0151,Home & Kitchen,Cookware Set,East,Credit Card,2,188.1,10.0
+TXN-100691,07/09/2025,CUST-0064,Clothing,Dress,South,Debit Card,3,47.36,0.0
+TXN-101231,2024-01-05,CUST-0286,Electronics,Smartwatch,East,Cash on Delivery,2,117.53,10.0
+TXN-101404,05/04/2025,CUST-0272,Clothing,Dress,South,Digital Wallet,2,153.31,0.0
+TXN-100690,2025-09-12,CUST-0211,Home & Kitchen,Blender,North,Net Banking,1,101.17,5.0
+TXN-100852,2025-09-28,CUST-0192,Electronics  ,Bluetooth Speaker,North,UPI,3,157.57,0.0
+TXN-100160,2025-04-03,CUST-0421,BEAUTY & PERSONAL CARE,Serum,Central,Debit Card,2,79.81,10.0
+TXN-100896,2024-04-06,CUST-0235,Sports & Outdoors,Camping Tent,East  ,UPI,4,116.66,30.0
+TXN-101190,27/10/2024,CUST-0218,Beauty & Personal Care,Hair Dryer,South,Debit Card,3,112.46,10.0
+TXN-100258,2024-12-21,CUST-0092,Electronics,Tablet,West,Cash on Delivery,1,576.63,5.0
+TXN-100336,2025-07-07,CUST-0042,HOME & KITCHEN,Coffee Maker,east ,Debit Card,1,147.65,10.0
+TXN-101408,2024-07-02,,Electronics,Bluetooth Speaker,West,UPI,5,194.97,5.0
+TXN-101040,2024-03-21,CUST-0217,ELECTRONICS,Smartwatch,west,Debit Card,4,147.83,
+TXN-100516,2024-03-22,,Electronics,Tablet,South,Credit Card,6,256.58,5.0
+TXN-101016,2024-02-06,CUST-0289,Electronics,Smartwatch,North,UPI,1,,0.0
+TXN-100769,2025-08-15,,Electronics  ,Headphones,South,UPI,2,141.23,0.0
+TXN-101317,2025-09-08,CUST-0157,Home & Kitchen,Cookware Set,SOUTH,UPI,1,260.3,30.0
+TXN-100762,2025-09-23,CUST-0301,Electronics,Laptop,South,Digital Wallet,2,1319.05,0.0
+TXN-101103,2025-04-21,CUST-0197,Sports & Outdoors,Yoga Mat,South,Debit Card,1,35.57,0.0
+TXN-100522,2025-01-18,CUST-0418,Clothing,T-Shirt,North,Debit Card,4,35.79,0.0
+TXN-100023,18/12/2025,,Books & Stationery,Technical Guide,East,Credit Card,1,39.12,5.0
+TXN-100357,28/09/2024,CUST-0445,Beauty & Personal Care,Moisturizer,West,Net Banking,2,70.47,5.0
+TXN-101272,2024-03-25,CUST-0236,Clothing,T-Shirt,West,Net Banking,-1,15.36,0.0
+TXN-100341,2025-05-12,CUST-0446,electronics ,Tablet,South  ,UPI,8,375.2,5.0
+TXN-100432,2024-11-30,CUST-0096,beauty & personal care ,Perfume,south ,UPI,3,108.86,10.0
+TXN-100474,N/A,CUST-0148, ELECTRONICS ,Headphones,North,Credit Card,3,86.63,0.0
+TXN-100218,08/01/2025,CUST-0188,Electronics,Tablet,east,Digital Wallet,3,814.28,5.0
+TXN-100912,2024-09-11,CUST-0040,Sports & Outdoors,Running Shoes,North,Credit Card,850,134.68,
+TXN-101205,30/01/2024,CUST-0363,Electronics,Smartwatch,central,Credit Card,1,84.81,10.0
+TXN-101012,29/06/2025,CUST-0230,Home & Kitchen,Cookware Set,north ,Net Banking,2,232.62,15.0
+TXN-100951,07/09/2025,,HOME & KITCHEN,Blender,South,Debit Card,1,126.77,10.0
+TXN-100094,unknown,CUST-0064,Clothing,Jeans,West,Credit Card,1,46.13,0.0
+TXN-101009,2025-10-08,CUST-0292,Beauty & Personal Care,Serum,South,Cash on Delivery,3,69.91,0.0
+TXN-101071,2025-05-09,CUST-0219,Sports & Outdoors,Water Bottle,West,Credit Card,1,43.19,5.0
+TXN-100697,2025-09-01,CUST-0368,Beauty & Personal Care,Serum,south,Credit Card,1,59.39,
+TXN-100997,2024-02-13,CUST-0191,Home & Kitchen,Cookware Set,Central,Cash on Delivery,1,249.9,15.0
+TXN-100154,2025-02-08,CUST-0059,Home & Kitchen,Blender,Central,Debit Card,2,142.7,5.0
+TXN-101300,22/09/2024,CUST-0356,Clothing,Jacket,North,Debit Card,2,193.39,
+TXN-101052,2025-02-02,CUST-0428,Electronics,Smartwatch,East,UPI,1,283.09,10.0
+TXN-100790,2024-03-20,CUST-0194,home & kitchen ,Air Purifier,East,Digital Wallet,1,147.37,5.0
+TXN-100581,20/06/2025,CUST-0140,Home & Kitchen,Cookware Set,North,Debit Card,3,118.61,10.0
+TXN-100704,2025-07-31,CUST-0001,Sports & Outdoors,Camping Tent,East,Cash on Delivery,4,332.23,10.0
+TXN-101259,07/02/2025,CUST-0323,Home & Kitchen,Desk Lamp,East,Credit Card,2,54.9,25.0
+TXN-100488,2024-01-30,CUST-0298,ELECTRONICS,Tablet,North,Debit Card,2,475.76,
+TXN-100560,22/08/2024,CUST-0010,Home & Kitchen  ,Air Purifier,west ,UPI,5,159.62,15.0
+TXN-100802,31/02/2025,CUST-0253,clothing,Dress,west,Credit Card,1,113.93,0.0
+TXN-100513,2024-08-27,CUST-0222,Electronics,Tablet,Central,UPI,1,877.33,10.0
+TXN-100634,2025-12-17,,Clothing,Dress, EAST ,Cash on Delivery,1,164.61,10.0
+TXN-101111,2025-11-25,CUST-0076,Electronics,Headphones,East,Net Banking,3,29531.55,0.0
+TXN-100683,2024-03-04,CUST-0126,electronics ,Laptop,North,UPI,1,,20.0
+TXN-100791,08/04/2025,CUST-0221,Electronics,Bluetooth Speaker,East,Net Banking,10,46.86,15.0
+TXN-100117,2025-02-27,CUST-0266,Beauty & Personal Care,Serum,North,Digital Wallet,1,90.29,0.0
+TXN-100741,2024-11-28,CUST-0428,Electronics,Smartwatch, WEST ,Digital Wallet,2,288.43,0.0
+TXN-101082,2025-04-15,CUST-0356,Books & Stationery,Technical Guide, EAST ,UPI,2,42.47,25.0
+TXN-100831,2025-02-21,CUST-0162,Home & Kitchen,Desk Lamp, NORTH ,UPI,1,48.37,15.0
+TXN-100120,2025-03-18,CUST-0412,Home & Kitchen,Cookware Set,West,UPI,2,113.39,0.0
+TXN-100657,2024-10-17,CUST-0381,Sports & Outdoors,Running Shoes,East,Digital Wallet,2,208.64,5.0
+TXN-100636,03/07/2024,CUST-0294,Electronics,Headphones,North,Cash on Delivery,2,224.43,15.0
+TXN-100370,06/07/2024,CUST-0331,sports & outdoors,Camping Tent,South,UPI,1,334.12,20.0
+TXN-100269,27/12/2025,CUST-0242,ELECTRONICS,Tablet,north,Debit Card,5,327.8,5.0
+TXN-100656,2025-06-13,CUST-0166,Clothing,Sneakers,South,Net Banking,2,46.48,5.0
+TXN-100936,15/12/2024,CUST-0037,Electronics,Tablet,West  ,Credit Card,1200,179.96,0.0
+TXN-100823,31/03/2024,CUST-0202,Clothing,Jeans,West,UPI,6,59.74,0.0
+TXN-100867,29/04/2024,CUST-0301,SPORTS & OUTDOORS,Camping Tent,East,Debit Card,3,410.76,
+TXN-100047,30/11/2024,CUST-0073,Clothing,Jacket,Central,Net Banking,4,144.35,
+TXN-101291,2024-08-01,CUST-0398,Home & Kitchen,Cookware Set,West,UPI,4,291.72,10.0
+TXN-100992,31/02/2025,CUST-0100, BEAUTY & PERSONAL CARE ,Moisturizer,West,Net Banking,1,26.44,10.0
+TXN-100877,2024-10-13,CUST-0446,Clothing,Jacket,West,UPI,1,208.16,15.0
+TXN-100774,09/04/2024,CUST-0214,Sports & Outdoors,Camping Tent,West,Credit Card,1,95.22,0.0
+TXN-101328,2024-07-15,CUST-0032,Home & Kitchen  ,Air Purifier,East,Debit Card,8,279.43,20.0
+TXN-100005,08/12/2024,CUST-0420,Electronics,Smartwatch,South,UPI,2,281.09,5.0
+TXN-101004,2025-10-31,CUST-0294,Electronics,Bluetooth Speaker,North  ,Credit Card,6,59.45,0.0
+TXN-101302,19/04/2024,CUST-0251,Home & Kitchen,Blender,South  ,Credit Card,2,116.94,0.0
+TXN-100264,31/01/2025,,Electronics,Bluetooth Speaker, SOUTH ,Credit Card,1,159.69,0.0
+TXN-101334,2024-06-10,CUST-0326,Books & Stationery,Art Supplies,East,Cash on Delivery,2,64.75,10.0
+TXN-100147,2024-08-20,CUST-0140,Clothing,Jacket,North  ,Credit Card,2,155.88,5.0
+TXN-100444,12/12/2025,CUST-0113,Electronics,Tablet,North,Credit Card,1,548.04,15.0
+TXN-101003,2024-10-21,CUST-0196,electronics ,Headphones,East,Net Banking,1,,
+TXN-101078,2024-06-05,CUST-0264,Home & Kitchen,Blender,East,Credit Card,1,68.57,5.0
+TXN-100838,2024-08-14,CUST-0274,Books & Stationery,Notebook Set,EAST,Net Banking,3,,20.0
+TXN-101340,2025-08-02,CUST-0126,Clothing,Sneakers,West,Digital Wallet,1,159.79,
+TXN-100305,2024-08-06,CUST-0417,Sports & Outdoors,Running Shoes,South,Digital Wallet,1,86.6,10.0
+TXN-101175,2025-06-11,CUST-0401,Home & Kitchen,Air Purifier,East,UPI,4,249.14,0.0
+TXN-100314,2024-08-09,,Clothing,Jacket,South,Cash on Delivery,3,161.1,25.0
+TXN-100150,2024-01-09,,electronics ,Bluetooth Speaker,East,UPI,1,216.77,0.0
+TXN-100575,2025-09-24,CUST-0396,Sports & Outdoors,Water Bottle,West,UPI,1,36.41,5.0
+TXN-100051,2025-05-09,CUST-0207,electronics ,Bluetooth Speaker,West,Credit Card,1,216.46,15.0
+TXN-101108,2025-03-03,CUST-0071,Clothing,Jacket,Central,Credit Card,10,252.8,10.0
+TXN-100727,2024-01-26,CUST-0374,Clothing  ,Sneakers,north ,Digital Wallet,1,49.57,20.0
+TXN-100834,2025-11-02,CUST-0084,Beauty & Personal Care,Moisturizer,south ,UPI,1,65.28,10.0
+TXN-101116,01/07/2025,CUST-0329,Electronics,Headphones,North,Debit Card,1,200.71,15.0
+TXN-100471,24/09/2025,CUST-0069,Clothing,T-Shirt,West,Net Banking,1,20.73,20.0
+TXN-100972,2024-05-21,CUST-0119,Electronics,Headphones,North,Cash on Delivery,2,150.31,20.0
+TXN-100654,16/07/2025,CUST-0125, ELECTRONICS ,Bluetooth Speaker,East,Net Banking,2,142.51,0.0
+TXN-100400,2024-01-22,,Clothing,T-Shirt,East,Net Banking,1,34.69,0.0
+TXN-100512,23/07/2024,CUST-0039,Sports & Outdoors,Camping Tent,west,Credit Card,1,361.89,5.0
+TXN-100321,28/01/2025,CUST-0343,Books & Stationery,Hardcover Novel,Central,Net Banking,1,32.22,15.0
+TXN-100020,24/04/2025,CUST-0318, HOME & KITCHEN ,Cookware Set,East,Net Banking,2,343.5,5.0
+TXN-100685,2025-08-26,CUST-0003, HOME & KITCHEN ,Coffee Maker,West  ,Debit Card,4,171.19,25.0
+TXN-100036,16/01/2024,CUST-0399,Electronics,Laptop,North,UPI,4,882.99,20.0
+TXN-100903,unknown,CUST-0410,Electronics,Laptop,West,Credit Card,5,547.81,20.0
+TXN-100828,2024-01-29,CUST-0224,Electronics,Tablet,West,Credit Card,3,465.12,20.0
+TXN-101345,2025-10-12,CUST-0044,Books & Stationery,Art Supplies,East  ,Credit Card,3,81.01,0.0
+TXN-100408,2024-09-28,CUST-0320,Sports & Outdoors,Running Shoes,West  ,Net Banking,2,71.84,20.0
+TXN-100921,04/01/2024,CUST-0099,Electronics,Laptop,west ,Credit Card,-2,551.44,20.0
+TXN-100538,17/09/2025,CUST-0070,Electronics,Tablet,South,Debit Card,6,235.51,0.0
+TXN-100759,2024-03-18,CUST-0048,Electronics,Laptop,East,Credit Card,1,,20.0
+TXN-101063,22/09/2025,CUST-0084, CLOTHING ,Jeans,north ,Net Banking,3,42.18,15.0
+TXN-100246,2025-04-24,CUST-0176,Sports & Outdoors,Camping Tent, WEST ,Net Banking,4,,
+TXN-101128,29/11/2025,CUST-0033,Beauty & Personal Care,Moisturizer,NORTH,Credit Card,2,25.92,0.0
+TXN-100785,2025-07-04,CUST-0415, BOOKS & STATIONERY ,Technical Guide,West,Cash on Delivery,150,37.46,0.0
+TXN-100490,2024-12-28,CUST-0284,home & kitchen ,Air Purifier,Central,Credit Card,1,150.57,0.0
+TXN-100155,11/05/2024,CUST-0002,Electronics,Tablet,South,Credit Card,2,501.17,20.0
+TXN-100962,03/08/2025,CUST-0083,Clothing,Jeans,West,Net Banking,1,104.28,0.0
+TXN-100854,2025-10-06,CUST-0432,books & stationery,Notebook Set,NORTH,Debit Card,2,,0.0
+TXN-100626,2025-12-24,CUST-0018,Clothing,Dress,South,UPI,1,53.34,15.0
+TXN-100686,28/04/2024,CUST-0116,Clothing  ,Jacket,North,UPI,5,147.43,25.0
+TXN-100570,2024-03-24,CUST-0360, HOME & KITCHEN ,Cookware Set,East,Cash on Delivery,1,225.17,15.0
+TXN-101105,2025-11-05,CUST-0196,electronics ,Tablet,east,Credit Card,3,286.46,10.0
+TXN-100018,27/01/2025,CUST-0074,Electronics,Smartwatch,NORTH,Credit Card,3,160.92,15.0
+TXN-100128,2025-03-07,CUST-0351,ELECTRONICS,Smartwatch,East,Debit Card,1,131.82,20.0
+TXN-100928,2025-09-16,CUST-0446,Sports & Outdoors,Water Bottle,West,Debit Card,1,27.24,10.0
+TXN-100981,01/11/2024,CUST-0114,Books & Stationery,Hardcover Novel,Central,Credit Card,5,16.25,0.0
+TXN-100866,2024-11-28,CUST-0427,books & stationery ,Technical Guide,East,Credit Card,2,37.71,5.0
+TXN-100191,2025-10-12,CUST-0229,Books & Stationery,Notebook Set,North,UPI,2,12.52,10.0
+TXN-101140,08/07/2025,CUST-0099, BEAUTY & PERSONAL CARE ,Hair Dryer,East,Net Banking,4,61.83,5.0
+TXN-100993,03/06/2025,CUST-0442,Sports & Outdoors,Water Bottle,North  ,UPI,250,24.7,5.0
+TXN-100251,2024-06-24,CUST-0344,Beauty & Personal Care,Serum,North,UPI,3,43.43,10.0
+TXN-101252,invalid_date,CUST-0113, ELECTRONICS ,Bluetooth Speaker,North,Cash on Delivery,3,110.0,20.0
+TXN-100607,18/09/2025,CUST-0362,sports & outdoors ,Camping Tent, WEST ,Debit Card,1,100.76,15.0
+TXN-100181,06/03/2025,CUST-0259,Sports & Outdoors,Water Bottle,West,UPI,3,38.72,0.0
+TXN-100302,16/01/2025,CUST-0396,Electronics,Laptop,South,UPI,2,1786.88,
+TXN-100497,17/04/2025,CUST-0298,Clothing,Dress,West,Digital Wallet,1,168.53,0.0
+TXN-101315,20/03/2024,CUST-0397,Electronics,Headphones,East,Debit Card,2,232.54,15.0
+TXN-101256,05/04/2025,,Sports & Outdoors,Camping Tent,central,UPI,1,,10.0
+TXN-101238,2024-04-09,CUST-0173,Clothing,Jeans,Central  ,Net Banking,3,51.05,0.0
+TXN-100518,29/07/2024,CUST-0102,beauty & personal care,Hair Dryer, EAST ,Debit Card,3,135.46,10.0
+TXN-101070,2024-11-16,CUST-0361,Clothing,Sneakers,West,Credit Card,8,,10.0
+TXN-100477,31/12/2025,CUST-0142,Clothing,Dress,North,Net Banking,6,97.78,0.0
+TXN-100158,2025-11-18,CUST-0100,Beauty & Personal Care,Moisturizer,North,UPI,1,31.66,20.0
+TXN-101196,29/10/2024,CUST-0400,Electronics,Tablet,East,Cash on Delivery,3,637.04,
+TXN-100017,2024-12-03,CUST-0002,home & kitchen ,Desk Lamp,Central,Debit Card,1,93.13,
+TXN-101073,27/01/2025,CUST-0334,Clothing,Jacket,North,UPI,1,,0.0
+TXN-100547,29/07/2025,CUST-0291,Clothing,T-Shirt,South,Net Banking,3,23.19,0.0
+TXN-100659,25/09/2024,CUST-0200,Home & Kitchen,Blender,North,Net Banking,1,46.84,10.0
+TXN-101227,2025-05-19,CUST-0342,Home & Kitchen,Blender,South,UPI,1,175.65,0.0
+TXN-101020,2025-04-11,CUST-0056,clothing,T-Shirt, NORTH ,Credit Card,2,12.37,0.0
+TXN-101319,2025-04-13,,beauty & personal care,Serum,north ,Debit Card,2,51.82,15.0
+TXN-100960,10/09/2024,CUST-0243, HOME & KITCHEN ,Coffee Maker,Central,UPI,5,112.18,10.0
+TXN-101410,06/04/2025,CUST-0116,beauty & personal care,Moisturizer,South,Credit Card,-2,44.86,0.0
+TXN-100284,2024-03-27,CUST-0096,CLOTHING,T-Shirt,South,Credit Card,8,15.14,0.0
+TXN-100798,22/05/2024,CUST-0416,Electronics,Headphones,NORTH,Credit Card,1,163.19,30.0
+TXN-100226,2025-02-19,CUST-0098,Books & Stationery,Art Supplies,South,Net Banking,3,51.23,
+TXN-100027,03/12/2024,CUST-0366,HOME & KITCHEN,Air Purifier, EAST ,Digital Wallet,4,271.14,20.0
+TXN-100438,09/02/2025,CUST-0230, HOME & KITCHEN ,Cookware Set,West,Net Banking,3,208.19,
+TXN-100947,2025-10-04,CUST-0324,beauty & personal care ,Hair Dryer,east,Credit Card,2,,0.0
+TXN-100230,17/06/2025,,electronics,Tablet,North,UPI,1,,0.0
+TXN-100038,2024-05-23,CUST-0102,HOME & KITCHEN,Air Purifier,North,Debit Card,2,181.52,0.0
+TXN-100750,2025-05-26,CUST-0087,Sports & Outdoors,Camping Tent,North,Credit Card,-4,406.17,5.0
+TXN-101046,2024-09-23,CUST-0120,CLOTHING,Sneakers,Central,Digital Wallet,1,141.68,0.0
+TXN-100470,07/05/2024,CUST-0075,Home & Kitchen,Coffee Maker,Central,Credit Card,4,37.9,0.0
+TXN-101279,2025-11-02,CUST-0074,Sports & Outdoors,Yoga Mat,West,Cash on Delivery,1,42.86,10.0
+TXN-101098,2024-07-20,CUST-0079,Sports & Outdoors,Camping Tent,East,Debit Card,1,293.72,15.0
+TXN-100688,2024-09-23,CUST-0280,Books & Stationery,Technical Guide,South,Debit Card,2,37.14,0.0
+TXN-101379,2024-03-15,CUST-0252,Home & Kitchen,Cookware Set, WEST ,Debit Card,2,330.65,
+TXN-100640,2024-07-26,,Sports & Outdoors,Running Shoes,Central,Cash on Delivery,1,135.82,0.0
+TXN-101015,2024-05-16,CUST-0348,Clothing,Jacket,East,Debit Card,2,172.63,0.0
+TXN-101219,2025-08-23,CUST-0065,beauty & personal care,Moisturizer,South,Cash on Delivery,2,35.67,15.0
+TXN-101159,2024-10-23,CUST-0142,clothing,T-Shirt,North,Credit Card,1,40.33,5.0
+TXN-101251,2024-04-04,CUST-0444,electronics,Tablet,North,Debit Card,10,,5.0
+TXN-101149,2024-12-11,CUST-0231,HOME & KITCHEN,Cookware Set,north ,UPI,4,77.24,20.0
+TXN-100801,2024-09-24,CUST-0142,Beauty & Personal Care,Perfume,West,UPI,2,158.79,0.0
+TXN-100161,2024-01-19,CUST-0348,Electronics,Bluetooth Speaker,West,UPI,1,82.09,0.0
+TXN-100957,16/11/2024,CUST-0186,Beauty & Personal Care,Serum,South  ,Net Banking,2,63.26,15.0
+TXN-101187,2024-10-01,CUST-0434, CLOTHING ,Jacket, WEST ,Cash on Delivery,2,99.01,15.0
+TXN-100822,2024-05-26,CUST-0119,Home & Kitchen,Air Purifier,East,Digital Wallet,1,215.84,
+TXN-101271,2025-10-27,CUST-0300,Books & Stationery,Notebook Set,South,Cash on Delivery,1,25.7,10.0
+TXN-100878,01/10/2025,,Clothing,T-Shirt,EAST,Debit Card,1,37.9,20.0
+TXN-100914,2024-07-27,CUST-0199,Books & Stationery,Notebook Set,central,Debit Card,1,10.81,5.0
+TXN-100153,2024-10-12,CUST-0120,Electronics,Headphones,South,UPI,3,,10.0
+TXN-101374,01/07/2025,CUST-0161,Sports & Outdoors,Running Shoes,East,Cash on Delivery,2,123.08,
+TXN-100510,2025-09-23,CUST-0433,Electronics,Laptop,West  ,Digital Wallet,1,925.11,10.0
+TXN-101136,2024-12-16,CUST-0377,Clothing,Jeans,West,Credit Card,1,90.8,15.0
+TXN-101322,13/06/2024,CUST-0364,Home & Kitchen,Coffee Maker, NORTH ,UPI,2,234.69,15.0
+TXN-100104,16/09/2024,CUST-0370,books & stationery,Technical Guide,North,Debit Card,2,54.27,
+TXN-100587,2025-11-08,CUST-0066,Electronics,Smartwatch,South,Debit Card,3,439.67,0.0
+TXN-101329,2025-05-11,CUST-0427,Clothing,Jacket,North,Digital Wallet,5,241.44,15.0
+TXN-101144,2024-06-01,CUST-0266,sports & outdoors ,Running Shoes,east,Debit Card,6,,
+TXN-100054,23/01/2024,CUST-0249,Beauty & Personal Care,Serum,North,Debit Card,2,22.65,0.0
+TXN-100152,01/04/2024,CUST-0130,Sports & Outdoors,Running Shoes,North,Credit Card,1,198.12,0.0
+TXN-100404,2025-10-21,CUST-0433,Electronics,Laptop,South,Digital Wallet,2,,0.0
+TXN-101294,11/06/2024,CUST-0319,Clothing,Sneakers,EAST,Credit Card,3,49.44,0.0
+TXN-100208,2024-12-12,CUST-0290,Beauty & Personal Care,Serum,Central,Cash on Delivery,3,34.95,25.0
+TXN-100848,2024-03-31,,beauty & personal care,Perfume,North,Cash on Delivery,2,163.78,10.0
+TXN-101123,19/08/2025,CUST-0134,Sports & Outdoors,Running Shoes,Central,Digital Wallet,3,127.15,0.0
+TXN-100009,2025-06-01,CUST-0436,Electronics,Laptop,WEST,UPI,1,971.56,0.0
+TXN-101015,2024-05-16,CUST-0348,Clothing,Jacket,East,Debit Card,2,172.63,0.0
+TXN-101344,29/07/2024,CUST-0053,Home & Kitchen,Cookware Set,North,Digital Wallet,1,215.67,10.0
+TXN-101061,23/08/2024,CUST-0143,books & stationery,Art Supplies,West,Credit Card,6,59.96,0.0
+TXN-100453,2025-05-12,CUST-0335,Beauty & Personal Care,Perfume,East,Cash on Delivery,5,107.64,0.0
+TXN-100254,2025-11-27,CUST-0095,Clothing,Dress,Central,Cash on Delivery,1,154.75,0.0
+TXN-100897,2025-05-28,CUST-0323,CLOTHING,Jacket,Central,Net Banking,1,219.5,10.0
+TXN-101309,TBD,CUST-0306,Electronics,Tablet,Central,UPI,2,,20.0
+TXN-100881,2025-05-15,CUST-0152,Clothing,Dress,West,Digital Wallet,1,,0.0
+TXN-101243,2024-09-27,CUST-0027,Clothing,Sneakers,South  ,Net Banking,1,140.06,5.0
+TXN-100624,22/01/2024,CUST-0309,HOME & KITCHEN,Blender,West  ,Cash on Delivery,1,38.09,0.0
+TXN-100346,2024-01-15,CUST-0022,Sports & Outdoors  ,Running Shoes,west,UPI,1,57.86,
+TXN-101287,2024-06-26,CUST-0180,Clothing,Dress,North,UPI,1,91.02,15.0
+TXN-100263,2025-07-06,CUST-0226,CLOTHING,Jeans,West,Digital Wallet,2,92.35,10.0
+TXN-100151,2024-05-28,CUST-0307,Sports & Outdoors,Yoga Mat, NORTH ,Credit Card,4,37.18,10.0
+TXN-100473,2025-03-09,CUST-0215,Electronics,Tablet,East,UPI,1,,25.0
+TXN-100641,09/06/2024,CUST-0401,Beauty & Personal Care,Perfume,North,UPI,3,87.4,10.0
+TXN-100515,10/05/2024,CUST-0126,Clothing,Jacket,South,UPI,4,227.63,0.0
+TXN-100806,2024-08-26,CUST-0373,Electronics,Headphones,Central,Debit Card,1,210.19,5.0
+TXN-100551,2024-12-01,CUST-0060,Home & Kitchen,Cookware Set,south ,Credit Card,2,103.89,0.0
+TXN-100929,10/11/2024,CUST-0212,Home & Kitchen,Air Purifier,east,UPI,1,220.99,10.0
+TXN-100489,2025-11-16,CUST-0132,HOME & KITCHEN,Coffee Maker,North,Debit Card,2,200.31,10.0
+TXN-101357,2024-07-01,CUST-0042,Home & Kitchen,Coffee Maker,East,Debit Card,2,104.02,15.0
+TXN-101172,12/01/2024,CUST-0145, BEAUTY & PERSONAL CARE ,Hair Dryer,Central,Digital Wallet,3,50.46,10.0
+TXN-100147,2024-08-20,CUST-0140,Clothing,Jacket,North  ,Credit Card,2,155.88,5.0
+TXN-100403,11/08/2025,CUST-0385,sports & outdoors,Yoga Mat,East,Debit Card,2,37.79,
+TXN-100955,2025-01-01,CUST-0426,Books & Stationery,Notebook Set, CENTRAL ,UPI,1,18.52,0.0
+TXN-101406,29/07/2025,CUST-0080,Clothing,Sneakers,Central,UPI,2,,20.0
+TXN-100660,2025-05-29,CUST-0272,Clothing,T-Shirt,North,Debit Card,3,30.32,20.0
+TXN-100464,30/10/2024,,Clothing,Dress,NORTH,Credit Card,4,,0.0
+TXN-100187,2025-05-12,CUST-0379,Clothing,Dress,Central,Credit Card,1,158.03,0.0
+TXN-101148,2024-12-04,CUST-0310,Sports & Outdoors,Water Bottle,North,Debit Card,3,41.54,15.0
+TXN-101225,2025-04-17,CUST-0036,Electronics,Smartwatch, SOUTH ,Credit Card,2,376.71,5.0
+TXN-100609,2025-01-01,CUST-0287,Beauty & Personal Care,Moisturizer,Central,UPI,1,18.9,10.0
+TXN-100144,2025-06-05,CUST-0392,Home & Kitchen,Coffee Maker,East,Credit Card,4,188.15,10.0
+TXN-100752,2024-08-23,CUST-0065,Clothing,Jacket,Central  ,Digital Wallet,2,135.46,0.0
+TXN-100982,22/11/2024,,sports & outdoors,Yoga Mat,East,UPI,1,45.23,5.0
+TXN-100198,2025-09-06,CUST-0376,Sports & Outdoors,Running Shoes,Central,Debit Card,1,69.54,20.0
+TXN-100884,2024-08-12,CUST-0225,Home & Kitchen,Blender,North,UPI,3,97.93,10.0
+TXN-100280,2024-11-11,CUST-0109,sports & outdoors ,Running Shoes,Central,Credit Card,1,,20.0
+TXN-100294,2025-06-12,CUST-0275,Electronics,Laptop,West,Debit Card,1,761.42,25.0
+TXN-101365,2024-01-29,,Home & Kitchen,Blender,west ,Credit Card,2,165.15,15.0
+TXN-100401,2025-12-03,CUST-0351,Clothing,T-Shirt,East,UPI,6,21.46,20.0
+TXN-100123,08/07/2024,CUST-0447,Electronics,Bluetooth Speaker,West,Digital Wallet,1,188.48,30.0
+TXN-101208,2025-06-25,CUST-0360,home & kitchen ,Blender,South,Debit Card,4,151.4,20.0
+TXN-100203,2025-04-17,CUST-0350,Home & Kitchen,Cookware Set,South,Net Banking,3,150.88,10.0
+TXN-100836,2024-06-06,CUST-0086,Home & Kitchen,Blender,North,UPI,1,65.39,0.0
+TXN-100247,31/02/2025,CUST-0123,Home & Kitchen,Coffee Maker,South,Digital Wallet,2,69.79,15.0
+TXN-101396,2024-12-20,CUST-0151,Electronics,Laptop,South,Debit Card,8,1320.58,5.0
+TXN-101409,2024-12-19,CUST-0185,Sports & Outdoors,Water Bottle,West,Debit Card,3,23.33,25.0
+TXN-101154,25/10/2024,CUST-0297,Electronics,Bluetooth Speaker,North,Digital Wallet,4,87.63,10.0
+TXN-100385,2025-01-11,CUST-0185, CLOTHING ,T-Shirt,west ,UPI,1,34.87,0.0
+TXN-101323,2025-12-25,CUST-0294,electronics,Bluetooth Speaker,South  ,Net Banking,6,170.68,0.0
+TXN-100855,2024-03-22,CUST-0285,Electronics,Smartwatch,North  ,Credit Card,3,404.02,0.0
+TXN-100220,2025-08-16,,Clothing  ,Jeans, WEST ,Cash on Delivery,2,101.24,0.0
+TXN-100642,2024-02-21,CUST-0229,Sports & Outdoors,Running Shoes,West,Digital Wallet,3,102.35,10.0
+TXN-100002,14/12/2025,CUST-0195,clothing,Dress,west,Credit Card,1,166.32,15.0
+TXN-100113,22/10/2025,CUST-0282,Clothing,Sneakers,CENTRAL,Debit Card,1,,10.0
+TXN-100699,2025-03-07,CUST-0262,Beauty & Personal Care,Serum,West,Credit Card,2,39.03,10.0
+TXN-100374,25/01/2025,CUST-0342,clothing,Jacket,North,Digital Wallet,2,122.44,0.0
+TXN-100952,2024-08-05,CUST-0323,Clothing,Sneakers,Central,Debit Card,1,81.51,0.0
+TXN-101318,14/10/2024,CUST-0218,Electronics,Smartwatch, SOUTH ,Digital Wallet,4,,5.0
+TXN-101292,09/02/2025,CUST-0433,Beauty & Personal Care,Hair Dryer,central ,UPI,3,104.6,15.0
+TXN-101354,2025-10-04,CUST-0363,Clothing,T-Shirt,South  ,UPI,4,20.71,
+TXN-100442,07/09/2025,CUST-0323,Electronics,Tablet,North,Digital Wallet,1,359.62,0.0
+TXN-101137,2025-05-11,CUST-0197,HOME & KITCHEN,Coffee Maker,east,Cash on Delivery,2,164.65,5.0
+TXN-101257,2025-03-24,CUST-0213,Beauty & Personal Care,Moisturizer,North,Debit Card,1,72.94,10.0
+TXN-100664,2024-06-26,CUST-0362,Electronics,Tablet,East,Credit Card,1,335.45,0.0
+TXN-101373,2024-09-29,CUST-0108,clothing,Jacket,West  ,Debit Card,3,253.35,0.0
+TXN-101258,2024-01-18,CUST-0214,Sports & Outdoors,Running Shoes, WEST ,Credit Card,1,172.23,10.0
+TXN-101332,2024-12-17,CUST-0037,Home & Kitchen,Desk Lamp,West,Debit Card,2,37.38,10.0
+TXN-100318,10/06/2025,CUST-0220,Beauty & Personal Care  ,Perfume,East,Digital Wallet,1,58.45,0.0
+TXN-100649,2024-09-09,CUST-0033,Beauty & Personal Care,Perfume,Central,Credit Card,2,41.25,5.0
+TXN-100710,2025-05-06,CUST-0189,Home & Kitchen,Air Purifier,west,Digital Wallet,1,165.22,10.0
+TXN-101283,31/02/2025,CUST-0321,Clothing,T-Shirt,north,Credit Card,2,24.1,0.0
+TXN-100973,13/09/2025,CUST-0449,Electronics,Smartwatch,south,Credit Card,1,93.4,15.0
+TXN-100628,26/12/2024,CUST-0358,Electronics,Headphones,west ,UPI,-5,217.07,15.0
+TXN-100633,2025-05-30,CUST-0388,Electronics  ,Tablet,Central,Credit Card,2,262.6,15.0
+TXN-101307,16/09/2024,CUST-0421,Home & Kitchen,Blender,CENTRAL,UPI,3,,
+TXN-101249,23/09/2025,CUST-0035,Sports & Outdoors,Yoga Mat,South,Debit Card,1,20.18,0.0
+TXN-100198,2025-09-06,CUST-0376,Sports & Outdoors,Running Shoes,Central,Debit Card,1,69.54,20.0
+TXN-101255,17/05/2025,CUST-0149,ELECTRONICS,Bluetooth Speaker,Central,Cash on Delivery,4,140.02,0.0
+TXN-101384,2024-04-27,CUST-0306,Books & Stationery  ,Art Supplies,Central,Debit Card,3,71.48,0.0
+TXN-100796,2024-08-29,CUST-0156,Clothing,Sneakers,North,Credit Card,4,146.72,15.0
+TXN-100646,2024-01-02,CUST-0318,Sports & Outdoors  ,Water Bottle,North,Credit Card,2,14.68,5.0
+TXN-101013,2025-07-06,CUST-0082,home & kitchen ,Cookware Set,North,UPI,3,263.73,20.0
+TXN-100557,08/10/2024,CUST-0228,Clothing,Sneakers,South,Debit Card,4,71.59,
+TXN-100682,09/08/2024,CUST-0146,Electronics,Tablet,south,Cash on Delivery,1,589.63,
+TXN-100578,2025-07-11,CUST-0028,Home & Kitchen  ,Desk Lamp,Central,Credit Card,1,60.83,10.0
+TXN-101110,2025-12-07,CUST-0203,electronics,Tablet,Central,UPI,-3,801.82,0.0
+TXN-101267,2025-11-15,CUST-0306,Electronics,Smartwatch,EAST,Digital Wallet,2,425.35,0.0
+TXN-101184,19/07/2024,CUST-0266,Electronics,Headphones,Central,Credit Card,4,43.12,0.0
+TXN-100525,03/06/2024,CUST-0238,electronics ,Headphones,Central,UPI,1,140.25,5.0
+TXN-101060,2025-11-12,CUST-0373,BEAUTY & PERSONAL CARE,Moisturizer,west ,Credit Card,10,19.98,5.0
+TXN-100541,2024-11-22,CUST-0054,Books & Stationery,Notebook Set,West,Credit Card,-4,18.86,15.0
+TXN-101195,12/12/2025,CUST-0269,Sports & Outdoors,Running Shoes,North,Credit Card,3,197.09,5.0
+TXN-100749,2024-09-24,CUST-0246,Sports & Outdoors,Camping Tent,South  ,UPI,5,95.44,0.0
+TXN-101387,2025-02-22,CUST-0087,Beauty & Personal Care,Hair Dryer,South,Credit Card,1,104.42,25.0
+TXN-100485,2024-01-15,CUST-0101,Electronics,Tablet,North,Digital Wallet,2,730.45,
+TXN-100096,2025-09-18,CUST-0139,Home & Kitchen,Cookware Set,West,Net Banking,2,170.24,10.0
+TXN-101021,2025-03-06,CUST-0028,Sports & Outdoors,Yoga Mat, NORTH ,Credit Card,1,27.24,5.0
+TXN-100564,2025-01-11,CUST-0300,Home & Kitchen,Cookware Set,West,UPI,2,213.76,10.0
+TXN-101265,2024-07-26,CUST-0017,Home & Kitchen,Desk Lamp,East,Credit Card,2,19.96,5.0
+TXN-100743,04/09/2024,CUST-0335,sports & outdoors,Water Bottle,west,Credit Card,5,41.93,10.0
+TXN-100864,2025-10-31,,home & kitchen ,Desk Lamp,West,Debit Card,1,54.07,15.0
+TXN-100892,14/04/2024,CUST-0430,Books & Stationery,Technical Guide,North,Credit Card,8,38.64,0.0
+TXN-101039,2025-11-02,CUST-0338,clothing ,Dress,West,Debit Card,2,126.08,15.0
+TXN-100207,2025-10-01,CUST-0412,Electronics,Tablet,Central,UPI,4,168.34,0.0
+TXN-100393,2025-02-01,CUST-0255,home & kitchen ,Coffee Maker,south ,Credit Card,4,141.61,20.0
+TXN-100795,2025-09-27,CUST-0079,Electronics,Tablet,West,Credit Card,4,492.56,20.0
+TXN-100871,2024-03-17,CUST-0153,Beauty & Personal Care,Serum,west ,Digital Wallet,4,56.74,0.0
+TXN-100398,22/06/2024,CUST-0195,Clothing,T-Shirt,South,Debit Card,1,28.15,20.0
+TXN-100767,11/06/2025,CUST-0238,Electronics,Tablet,West,Net Banking,2,613.25,
+TXN-101377,04/03/2025,CUST-0118,Beauty & Personal Care,Perfume,South,Credit Card,1,,0.0
+TXN-101242,2024-05-27,CUST-0115,Clothing,Dress,South,Debit Card,2,136.25,10.0
+TXN-101029,2025-02-07,CUST-0019,Beauty & Personal Care,Moisturizer,east,Cash on Delivery,4,69.72,10.0
+TXN-100643,2024-12-14,CUST-0169,Electronics,Bluetooth Speaker,south,Debit Card,4,99.36,20.0
+TXN-100613,15/01/2024,CUST-0191,Books & Stationery,Hardcover Novel,South,Credit Card,1,25.95,0.0
+TXN-100961,2024-12-09,CUST-0256,Home & Kitchen,Air Purifier,South,Credit Card,1,180.67,5.0
+TXN-100726,2025-06-17,CUST-0383, ELECTRONICS ,Laptop,south ,Credit Card,2,1556.26,0.0
+TXN-100684,02/10/2025,CUST-0254,Clothing,Jeans,South  ,UPI,2,116.34,0.0
+TXN-100099,2025-03-05,CUST-0127,ELECTRONICS,Smartwatch,SOUTH,Credit Card,2,317.91,
+TXN-100805,31/03/2025,CUST-0337,electronics,Smartwatch,NORTH,Credit Card,1,398.53,10.0
+TXN-100407,14/03/2024,CUST-0254,Clothing,Jeans,South  ,UPI,3,90.36,0.0
+TXN-100503,2025-10-08,CUST-0225,Books & Stationery,Technical Guide,North,Credit Card,2,78.13,20.0
+TXN-101072,2024-07-18,CUST-0436,Home & Kitchen,Air Purifier,North,UPI,1,97.43,15.0
+TXN-101057,2024-10-23,CUST-0221,BOOKS & STATIONERY,Technical Guide, EAST ,Credit Card,1,54.95,
+TXN-100930,19/10/2024,CUST-0449,beauty & personal care,Moisturizer,West,Credit Card,1,21.26,0.0
+TXN-100780,2025-01-09,CUST-0179, SPORTS & OUTDOORS ,Water Bottle,West,Credit Card,-3,42.42,0.0
+TXN-100201,2025-11-19,CUST-0154,Beauty & Personal Care,Hair Dryer,WEST,Digital Wallet,2,,10.0
+TXN-100135,2024-05-07,CUST-0104,Home & Kitchen,Air Purifier,Central,Cash on Delivery,2,264.1,5.0
+TXN-101052,2025-02-02,CUST-0428,Electronics,Smartwatch,East,UPI,1,283.09,10.0
+TXN-100041,2024-07-19,CUST-0294,Clothing,Sneakers,South,Debit Card,2,70.37,15.0
+TXN-101018,05/04/2024,CUST-0246,Sports & Outdoors,Camping Tent,North  ,Debit Card,2,196.12,0.0
+TXN-100231,08/09/2024,CUST-0291,electronics ,Tablet,South,UPI,2,255.77,0.0
+TXN-100379,2025-05-10,CUST-0400,Clothing,Jacket,North,Debit Card,1,,0.0
+TXN-100289,2025-11-18,CUST-0049,Home & Kitchen,Desk Lamp, SOUTH ,Debit Card,8,95371.4,0.0
+TXN-100419,10/09/2024,CUST-0407,Electronics,Smartwatch,South,Credit Card,6,302.51,5.0
+TXN-100392,04/10/2024,CUST-0288,electronics ,Bluetooth Speaker,west,UPI,4,93.66,0.0
+TXN-100593,04/02/2024,CUST-0188,Clothing,Dress,North,UPI,2,149.42,10.0
+TXN-101163,2025-13-45,,Sports & Outdoors,Water Bottle,South  ,Net Banking,2,16.51,25.0
+TXN-101087,unknown,,Beauty & Personal Care,Hair Dryer,NORTH,Debit Card,1,76.26,10.0
+TXN-100648,2025-05-08,CUST-0107,Home & Kitchen,Air Purifier,East,UPI,8,133.2,10.0
+TXN-101153,2024-02-28,CUST-0266,Electronics,Headphones,North,Net Banking,2,109.72,10.0
+TXN-101368,18/11/2025,CUST-0202,Electronics,Bluetooth Speaker,East,Credit Card,4,180.02,0.0
+TXN-100521,2025-12-30,CUST-0310,Sports & Outdoors,Water Bottle,North,Credit Card,5,29.74,10.0
+TXN-100065,2024-11-13,CUST-0242,Home & Kitchen  ,Coffee Maker,East,UPI,2,129.24,0.0
+TXN-100015,2025-08-12,CUST-0012,Clothing,Dress,South,Credit Card,3,45.28,0.0
+TXN-101181,18/09/2024,CUST-0144,Beauty & Personal Care,Hair Dryer,South,UPI,1,59.74,10.0
+TXN-101065,2024-12-17,CUST-0140,clothing,Sneakers,North,Net Banking,5,59.95,15.0
+TXN-100493,2024-09-26,CUST-0167,Beauty & Personal Care,Perfume, EAST ,Credit Card,1,53.52,0.0
+TXN-100380,2025-01-08,CUST-0384,Beauty & Personal Care,Serum,South,UPI,3,34.57,0.0
+TXN-100188,13/02/2024,CUST-0145, ELECTRONICS ,Smartwatch,NORTH,Credit Card,1,,0.0
+TXN-100764,2024-08-09,CUST-0366,Electronics,Tablet,west,UPI,2,669.58,25.0
+TXN-100217,TBD,CUST-0349,electronics,Laptop, CENTRAL ,Credit Card,3,1457.19,0.0
+TXN-100792,2025-03-31,CUST-0099,Clothing,Dress,West,Debit Card,2,101.03,5.0
+TXN-101077,23/06/2025,CUST-0203,home & kitchen ,Coffee Maker,East,Credit Card,4,63.96,10.0
+TXN-100879,2025-05-21,CUST-0420,home & kitchen,Blender,east ,Credit Card,2,87.81,10.0
+TXN-100338,2024-04-24,CUST-0245,Beauty & Personal Care,Moisturizer,North,Net Banking,1,54.26,20.0
+TXN-100720,2025-10-07,CUST-0439,Books & Stationery,Technical Guide,East,Net Banking,3,62.69,0.0
+TXN-100296,22/05/2024,CUST-0134,Books & Stationery,Technical Guide,East,Credit Card,2,71.1,15.0
+TXN-101017,10/09/2024,CUST-0096,beauty & personal care ,Serum,NORTH,Credit Card,1,,
+TXN-101276,22/06/2024,CUST-0388,Clothing,Jacket,South,Digital Wallet,1,220.27,0.0
+TXN-100456,2025-03-02,CUST-0203,Electronics,Tablet,Central,UPI,2,310.37,0.0
+TXN-101157,2024-11-30,CUST-0212,Electronics,Smartwatch,South,Debit Card,2,316.61,0.0
+TXN-100816,2025-05-19,CUST-0230,sports & outdoors ,Running Shoes,South,UPI,8,152.67,10.0
+TXN-100270,2025-06-28,,Electronics,Bluetooth Speaker,West,Net Banking,1,187.65,0.0
+TXN-100996,08/07/2024,CUST-0142,Clothing,Dress,West,Net Banking,1,189.56,5.0
+TXN-100202,2024-03-15,,Books & Stationery,Technical Guide,East,Digital Wallet,1,83.86,0.0
+TXN-100162,2025-01-15,CUST-0002,books & stationery ,Notebook Set,North,UPI,150,14.11,20.0
+TXN-100730,2024-06-03,CUST-0115,HOME & KITCHEN,Desk Lamp,South,UPI,2,39.34,25.0
+TXN-100402,13/08/2024,CUST-0360,Books & Stationery,Hardcover Novel,Central,Credit Card,3,17.35,25.0
+TXN-100703,2025-04-29,CUST-0094,electronics ,Smartwatch,West,Net Banking,2,162.04,15.0
+TXN-101130,2024-08-18,CUST-0081,Books & Stationery,Technical Guide,West,UPI,2,64.53,5.0
+TXN-100566,2025-10-03,,Beauty & Personal Care,Serum, EAST ,Credit Card,2,22.52,20.0
+TXN-100768,2024-12-07,CUST-0247,electronics,Headphones,North,UPI,1,177.62,15.0
+TXN-101022,02/06/2024,CUST-0177,Beauty & Personal Care,Serum,west,Credit Card,2,80.75,10.0
+TXN-101026,2025-07-23,CUST-0382,Clothing,Jeans,South,Net Banking,1,116.4,30.0
+TXN-100227,2024-03-02,CUST-0119,Electronics,Headphones,North,Cash on Delivery,2,169.1,10.0
+TXN-101105,2025-11-05,CUST-0196,electronics ,Tablet,east,Credit Card,3,286.46,10.0
+TXN-100206,19/02/2024,CUST-0303,Electronics,Smartwatch,West,Digital Wallet,5,,
+TXN-100035,2024-08-15,CUST-0244,Home & Kitchen,Coffee Maker,Central,UPI,10,72.48,25.0
+TXN-100776,2025-02-05,CUST-0390,Sports & Outdoors,Camping Tent,West,Net Banking,3,362.84,0.0
+TXN-100509,18/10/2024,CUST-0048,HOME & KITCHEN,Blender,north ,Net Banking,1,51.07,5.0
+TXN-100895,2024-10-25,CUST-0446,beauty & personal care ,Moisturizer,South,Net Banking,3,65.08,
+TXN-101391,2024-05-18,CUST-0211,Books & Stationery,Art Supplies,South,Credit Card,2,69.06,20.0
+TXN-100092,2024-01-31,CUST-0343,Beauty & Personal Care,Perfume,South,Credit Card,1,149.01,0.0
+TXN-101364,06/12/2024,CUST-0086,Electronics,Headphones,SOUTH,UPI,6,201.01,0.0
+TXN-100898,26/02/2024,CUST-0089,Electronics,Tablet,South,UPI,2,802.26,5.0
+TXN-100565,20/09/2025,CUST-0355, BEAUTY & PERSONAL CARE ,Moisturizer,Central,UPI,3,62.41,0.0
+TXN-101370,2024-08-24,CUST-0092,Clothing,T-Shirt,East,Debit Card,2,36.79,0.0
+TXN-100777,2025-02-10,CUST-0128,Home & Kitchen,Blender, WEST ,Credit Card,1,122.23,10.0
+TXN-100242,13/05/2024,CUST-0341,Sports & Outdoors  ,Camping Tent,NORTH,Debit Card,2,298.2,15.0
+TXN-100014,2024-10-07,CUST-0008,Sports & Outdoors,Water Bottle,Central,Net Banking,4,42.57,5.0
+TXN-100316,2024-04-22,CUST-0192,CLOTHING,Sneakers,Central,UPI,1,146.14,
+TXN-100601,2025-05-08,CUST-0166,Home & Kitchen,Air Purifier,South,Credit Card,1,94.29,10.0
+TXN-100388,2024-06-15,CUST-0421,Books & Stationery,Hardcover Novel,South,Debit Card,1,30.18,20.0
+TXN-101298,10/10/2024,CUST-0133,Electronics,Laptop,East,Debit Card,3,1206.81,25.0
+TXN-100167,2025-07-26,,Sports & Outdoors,Running Shoes,East,Credit Card,3,49789.42,15.0
+TXN-100841,2024-05-26,CUST-0096,electronics ,Smartwatch,West,Credit Card,-3,,0.0
+TXN-100021,09/04/2025,CUST-0135,Beauty & Personal Care,Moisturizer,South,Debit Card,1,17.0,20.0
+TXN-100647,unknown,CUST-0233,Electronics,Laptop,North,Digital Wallet,5,1594.35,0.0
+TXN-101155,17/06/2025,CUST-0198,HOME & KITCHEN,Cookware Set,West,Credit Card,2,348.86,25.0
+TXN-100832,2025-12-28,CUST-0033,Home & Kitchen,Desk Lamp, CENTRAL ,Credit Card,10,61.54,20.0
+TXN-101268,20/07/2025,CUST-0203,Books & Stationery,Hardcover Novel,South,Debit Card,3,36.49,0.0
+TXN-100563,2025-07-22,CUST-0204,Sports & Outdoors,Running Shoes,west ,Cash on Delivery,3,204.76,20.0
+TXN-100879,2025-05-21,CUST-0420,home & kitchen,Blender,east ,Credit Card,2,87.81,10.0
+TXN-100687,29/05/2025,CUST-0075,CLOTHING,Sneakers,East,UPI,1,179.69,5.0
+TXN-100958,02/05/2024,CUST-0109, HOME & KITCHEN ,Blender,South,UPI,3,63.35,10.0
+TXN-100190,27/05/2024,CUST-0434,Clothing,Jeans,south,Credit Card,2,92.63,15.0
+TXN-100976,2025-03-07,CUST-0419,Home & Kitchen,Cookware Set,East,Credit Card,4,136.12,0.0
+TXN-100700,25/02/2024,CUST-0450,Clothing,T-Shirt,North,Credit Card,2,29.4,30.0
+TXN-100511,2025-03-26,CUST-0298,Electronics,Bluetooth Speaker,South,Debit Card,8,108.55,0.0
+TXN-101083,08/07/2024,CUST-0296,Books & Stationery,Notebook Set,CENTRAL,Credit Card,1,31.65,20.0
+TXN-100475,21/09/2024,CUST-0182,CLOTHING,Dress,north ,Net Banking,8,81.9,0.0
+TXN-100857,2025-12-27,CUST-0338,beauty & personal care ,Perfume, NORTH ,UPI,8,64.05,20.0
+TXN-100748,21/04/2025,CUST-0061,Clothing,Sneakers,West,Credit Card,3,131.29,25.0
+TXN-100253,2025-09-19,CUST-0425,Clothing,Sneakers,North,Credit Card,3,55.5,20.0
+TXN-100022,2025-07-26,CUST-0358,Clothing,Jeans,North,Debit Card,1,48.06,10.0
+TXN-101338,2025-10-11,CUST-0377,Home & Kitchen,Blender,West,Cash on Delivery,2,122.24,15.0
+TXN-100460,25/08/2025,CUST-0210,Home & Kitchen,Cookware Set,East,Digital Wallet,4,132.96,10.0
+TXN-101185,11/12/2024,CUST-0160,Electronics,Tablet,South,UPI,2,798.06,10.0
+TXN-100277,invalid_date,CUST-0111,Clothing,Dress,Central  ,UPI,2,50.78,
+TXN-100956,2024-11-08,,Sports & Outdoors,Running Shoes,south,Debit Card,1,93.03,25.0
+TXN-101216,2024-01-08,CUST-0193,Home & Kitchen,Coffee Maker,Central  ,Debit Card,3,55.49,0.0
+TXN-100386,2025-03-24,CUST-0361,Books & Stationery,Notebook Set,Central,Digital Wallet,-1,31.7,30.0
+TXN-100806,2024-08-26,CUST-0373,Electronics,Headphones,Central,Debit Card,1,210.19,5.0
+TXN-101037,15/10/2024,CUST-0303,Clothing,T-Shirt,East,Net Banking,1,29.92,20.0
+TXN-100344,29/06/2025,CUST-0135,home & kitchen ,Blender,West,Debit Card,2,34.99,25.0
+TXN-100770,24/08/2024,CUST-0369,Home & Kitchen  ,Air Purifier,West,UPI,2,222.97,5.0
+TXN-101333,11/02/2024,CUST-0186,HOME & KITCHEN,Desk Lamp,South,Debit Card,5,25.76,20.0
+TXN-100131,27/10/2024,CUST-0201,Electronics,Tablet,East,Debit Card,1,873.39,15.0
+TXN-100872,2024-10-25,CUST-0142,Electronics,Smartwatch,West,Credit Card,1,446.62,0.0
+TXN-101124,2024-01-13,CUST-0243,Electronics,Tablet,West,Credit Card,4,185.61,0.0
+TXN-101397,2024-08-22,CUST-0225,Home & Kitchen,Desk Lamp,Central,Net Banking,1,61.67,15.0
+TXN-100088,2025-09-22,CUST-0377,Home & Kitchen,Cookware Set,West,UPI,6,133.61,30.0
+TXN-101273,2025-03-14,,Clothing,T-Shirt,West,Cash on Delivery,1,22.27,10.0
+TXN-100331,2025-02-03,CUST-0309,Beauty & Personal Care,Moisturizer,Central,Digital Wallet,1,41.01,15.0
+TXN-101239,30/06/2025,,Electronics,Tablet,WEST,Debit Card,1,863.66,20.0
+TXN-100467,2024-06-03,CUST-0006,Beauty & Personal Care,Hair Dryer,Central,Debit Card,6,95.09,5.0
+TXN-100122,02/03/2024,CUST-0361,Beauty & Personal Care,Moisturizer,North,UPI,150,71.91,0.0
+TXN-101045,2024-01-22,,Electronics  ,Headphones,North,Net Banking,4,184.75,10.0
+TXN-101096,2024-02-29,CUST-0189,Clothing,T-Shirt,North,UPI,5,37.83,10.0
+TXN-101131,19/06/2024,CUST-0215,Books & Stationery,Hardcover Novel, NORTH ,UPI,1,21.96,25.0
+TXN-101295,2025-02-24,CUST-0136,CLOTHING,Jacket,West,Net Banking,1,67.74,0.0
+TXN-100861,2024-07-30,CUST-0021,beauty & personal care ,Serum,North,Credit Card,3,59.02,10.0
+TXN-100116,07/06/2024,CUST-0181,Sports & Outdoors,Running Shoes,West,Credit Card,6,96.55,15.0
+TXN-101127,11/11/2025,CUST-0069,Home & Kitchen,Coffee Maker,West,Debit Card,8,230.41,15.0
